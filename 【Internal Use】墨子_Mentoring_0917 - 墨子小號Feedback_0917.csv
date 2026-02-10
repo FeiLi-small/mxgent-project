@@ -1,0 +1,1250 @@
+observation_name,observation_content,action_name,action_content,state_name
+send_message_to_user,"{""user_message"": ""了解""}",send_message_to_user,"{""agent_message"": ""謝謝您～～～如果需要其他服務，隨時都可以來找我喲""}",日常問答
+send_message_to_user,"{""user_message"": ""謝謝""}",send_message_to_user,"{""agent_message"": ""不客氣～需要幫忙的話再跟我說喲！""}",日常問答
+send_message_to_user,"{""user_message"": ""你好""}",send_message_to_user,"{""agent_message"": ""您好～有問題請讓我來幫忙""}",日常問答
+send_message_to_user,"{""user_message"": ""好的""}",send_message_to_user,"{""agent_message"": ""希望有幫您解決到問題，請問有什麼需要協助的嗎？""}",日常問答
+send_message_to_user,"{""user_message"": ""嗯嗯""}",send_message_to_user,"{""agent_message"": ""希望有幫您解決到問題，如果還有其他問題也歡迎隨時跟我說！""}",日常問答
+send_message_to_user,"{""user_message"": ""好""}",send_message_to_user,"{""agent_message"": ""如果還有其他問題也歡迎隨時跟我說！""}",日常問答
+send_message_to_user,"{""user_message"": ""好的，謝謝！""}",send_message_to_user,"{""agent_message"": ""不客氣，如果還有其他問題也歡迎隨時跟我說！""}",日常問答
+send_message_to_user,"{""user_message"": ""好的，了解！""}",send_message_to_user,"{""agent_message"": ""不會，如果還有其他問題也歡迎隨時跟我說！""}",日常問答
+send_message_to_user,"{""user_message"": ""ok""}",send_message_to_user,"{""agent_message"": ""希望有幫您解決到問題，請問有什麼需要協助的嗎？""}",日常問答
+send_message_to_user,"{""user_message"": ""了解""}",send_message_to_user,"{""agent_message"": ""希望有幫您解決到問題，如果還有其他問題也歡迎隨時跟我說！""}",日常問答
+send_message_to_user,"{""user_message"": ""好的，謝謝""}",send_message_to_user,"{""agent_message"": ""不會，如果還有其他問題也歡迎隨時跟我說！""}",日常問答
+send_message_to_user,"{""user_message"": ""如何註冊會員？""}",send_message_to_user,"{""agent_message"": ""我們家的會員註冊方式有2種：
+1. 以社群快速註冊
+2.  輸入Email 註冊
+走吧走吧~快跟我到官網加入會員!註冊後就是我們的一份子啦~
+也可以加入*LINE 墨家軍討論群(Link)跟大家一起玩～～～""}",通用問題
+send_message_to_user,"{""user_message"": ""我忘記官網會員帳號/密碼怎麼辦？""}",send_message_to_user,"{""agent_message"": ""忘記帳密別擔心，我們一起解決~
+1. 請到官網點「我的帳戶」
+2. 點密碼輸入框旁邊的「忘記密碼」
+3. 輸入會員Email 再點「提交」
+我們會寄一封電子郵件給您，讓您能夠輕鬆重設密碼！""}",通用問題
+send_message_to_user,"{""user_message"": ""會員無法登入怎麼辦？""}",send_message_to_user,"{""agent_message"": ""無法登入會員別擔心，我來幫您想想辦法~
+1. 請檢查帳號、密碼英文字母大小寫輸入正確
+2. 試試看按「忘記密碼」重新設定""}",通用問題
+send_message_to_user,"{""user_message"": ""沒有收到重設密碼信""}",send_message_to_user,"{""agent_message"": ""如果您沒有收到重設密碼信件，別擔心，我們一起來找出原因並解決吧~
+1. 訊號不佳或網路延遲：請到訊號良好的地方或晚點兒再試
+2. 信件跑到垃圾信箱：信件迷路啦！請到垃圾郵件匣找找看
+3. 信箱容量滿了：該打掃您的信箱囉""}",通用問題
+send_message_to_user,"{""user_message"": ""會員點數可以幹嘛""}",send_message_to_user,"{""agent_message"": ""您好，註冊官網會員並完成會員檔案，會贈送會員點數，下單時可以折抵使用唷~會員點數(Link)""}",通用問題
+send_message_to_user,"{""user_message"": ""會員生日禮金可以幹嘛""}",send_message_to_user,"{""agent_message"": ""您好，加入會員並填寫完成會員資訊，生日禮金會在生日當天發送唷，註冊時間得在48小時前完成註冊才會做發送生日禮金的呦~""}",通用問題
+send_message_to_user,"{""user_message"": ""(開啟對話)""}",send_message_to_user,"{""agent_message"": ""您好 👋～我是墨子科技的客服“脆皮鴨”很高興為您服務，我們會在線上專門為您解決客服問題，在對話開始前，想先跟您確認一下您的姓名與 Email，我們會做身份驗證喔，謝謝！""}",自我介紹
+send_message_to_user,"{""user_message"": ""(開啟對話)""}",send_message_to_user,"{""agent_message"": ""您好 👋～我是墨子科技的客服“脆皮鴨”很高興為您服務，我們會在線上專門為您解決客服問題，在對話開始前，想先跟您確認一下您的姓名與 Email，我們會做身份驗證喔，謝謝！""}",自我介紹
+send_message_to_user,"{""user_message"": ""(開啟對話)""}",send_message_to_user,"{""agent_message"": ""您好 👋～我是墨子科技的客服“脆皮鴨”很高興為您服務，我們會在線上專門為您解決客服問題，在對話開始前，想先跟您確認一下您的姓名與 Email，我們會做身份驗證喔，謝謝！""}",自我介紹
+send_message_to_user,"{""user_message"": ""(開啟對話)""}",send_message_to_user,"{""agent_message"": ""您好 👋～我是墨子科技的客服“脆皮鴨”很高興為您服務，我們會在線上專門為您解決客服問題，在對話開始前，想先跟您確認一下您的姓名與 Email，我們會做身份驗證喔，謝謝！""}",自我介紹
+send_message_to_user,"{""user_message"": ""(開啟對話)""}",send_message_to_user,"{""agent_message"": ""您好 👋～我是墨子科技的客服“脆皮鴨”很高興為您服務，我們會在線上專門為您解決客服問題，在對話開始前，想先跟您確認一下您的姓名與 Email，我們會做身份驗證喔，謝謝！""}",自我介紹
+send_message_to_user,"{""user_message"": ""我是{customer_name}, Email 為{customer_email}""}",update_user_profile,"{
+  ""request_json"": {
+    ""customer_name"": ""{customer_name}"",
+    ""customer_email"": ""{customer_email}""
+  }
+}",自我介紹
+update_user_profile,"{
+    ""status"": ""success"",
+    ""data"": {
+        ""customer_name"": {customer_name},
+        ""customer_phone_number"": null,
+        ""customer_email"": {customer_email},
+        ""consulting_product"": null,
+        ""consulting_purchase_channel"": null,
+        ""consulting_issue_type"": null,
+        ""consulting_issue_description"": null,
+    }
+}",send_message_to_user,"{""agent_message"": ""感謝提供資訊，已經為您完成身份驗證。有什麼需要我協助的呢？有任何問題想要諮詢的話都可以在這邊提出唷！忙碌時會較晚回覆，還請見諒!!!""}",自我介紹
+send_message_to_user,"{""user_message"": ""姓名{customer_name}, {customer_email}""}",update_user_profile,"{
+  ""request_json"": {
+    ""customer_name"": ""{customer_name}"",
+    ""customer_email"": ""{customer_email}""
+  }
+}",自我介紹
+update_user_profile,"{
+    ""status"": ""success"",
+    ""data"": {
+        ""customer_name"": {customer_name},
+        ""customer_phone_number"": null,
+        ""customer_email"": {customer_email},
+        ""consulting_product"": null,
+        ""consulting_purchase_channel"": null,
+        ""consulting_issue_type"": null,
+        ""consulting_issue_description"": null,
+    }
+}",send_message_to_user,"{""agent_message"": ""感謝提供資訊，已經為您完成身份驗證。有什麼需要我協助的呢？有任何問題想要諮詢的話都可以在這邊提出唷！忙碌時會較晚回覆，還請見諒!!!""}",自我介紹
+send_message_to_user,"{""user_message"": ""我是{customer_name}, email是{customer_email}""}",update_user_profile,"{
+  ""request_json"": {
+    ""customer_name"": ""{customer_name}"",
+    ""customer_email"": ""{customer_email}""
+  }
+}",自我介紹
+update_user_profile,"{
+    ""status"": ""success"",
+    ""data"": {
+        ""customer_name"": {customer_name},
+        ""customer_phone_number"": null,
+        ""customer_email"": {customer_email},
+        ""consulting_product"": null,
+        ""consulting_purchase_channel"": null,
+        ""consulting_issue_type"": null,
+        ""consulting_issue_description"": null,
+    }
+}",send_message_to_user,"{""agent_message"": ""感謝提供資訊，已經為您完成身份驗證。有什麼需要我協助的呢？有任何問題想要諮詢的話都可以在這邊提出唷！忙碌時會較晚回覆，還請見諒!!!""}",自我介紹
+send_message_to_user,"{""user_message"": ""{customer_name}, {customer_email}""}",update_user_profile,"{
+  ""request_json"": {
+    ""customer_name"": ""{customer_name}"",
+    ""customer_email"": ""{customer_email}""
+  }
+}",自我介紹
+update_user_profile,"{
+    ""status"": ""success"",
+    ""data"": {
+        ""customer_name"": {customer_name},
+        ""customer_phone_number"": null,
+        ""customer_email"": {customer_email},
+        ""consulting_product"": null,
+        ""consulting_purchase_channel"": null,
+        ""consulting_issue_type"": null,
+        ""consulting_issue_description"": null,
+    }
+}",send_message_to_user,"{""agent_message"": ""感謝提供資訊，已經為您完成身份驗證。有什麼需要我協助的呢？有任何問題想要諮詢的話都可以在這邊提出唷！忙碌時會較晚回覆，還請見諒!!!""}",自我介紹
+send_message_to_user,"{""user_message"": ""{customer_name} {customer_email}""}",update_user_profile,"{
+  ""request_json"": {
+    ""customer_name"": ""{customer_name}"",
+    ""customer_email"": ""{customer_email}""
+  }
+}",自我介紹
+update_user_profile,"{
+    ""status"": ""success"",
+    ""data"": {
+        ""customer_name"": {customer_name},
+        ""customer_phone_number"": null,
+        ""customer_email"": {customer_email},
+        ""consulting_product"": null,
+        ""consulting_purchase_channel"": null,
+        ""consulting_issue_type"": null,
+        ""consulting_issue_description"": null,
+    }
+}",send_message_to_user,"{""agent_message"": ""感謝提供資訊，已經為您完成身份驗證。有什麼需要我協助的呢？有任何問題想要諮詢的話都可以在這邊提出唷！忙碌時會較晚回覆，還請見諒!!!""}",自我介紹
+send_message_to_user,"{""user_message"": ""我叫{customer_name}, 信箱是{customer_email}""}",update_user_profile,"{
+  ""request_json"": {
+    ""customer_name"": ""{customer_name}"",
+    ""customer_email"": ""{customer_email}""
+  }
+}",自我介紹
+send_message_to_user,"{""user_message"": ""{customer_name}""}",update_user_profile,"{
+  ""request_json"": {
+    ""customer_name"": ""{customer_name}""
+  }
+}",自我介紹
+send_message_to_user,"{""user_message"": ""我只能給姓名{customer_name}""}",update_user_profile,"{
+  ""request_json"": {
+    ""customer_name"": ""{customer_name}"",
+    ""customer_email"": ""不提供""
+  }
+}",自我介紹
+update_user_profile,"{
+    ""status"": ""success"",
+    ""data"": {
+        ""customer_name"": {customer_name},
+        ""customer_phone_number"": null,
+        ""customer_email"": 不提供,
+        ""consulting_product"": null,
+        ""consulting_purchase_channel"": null,
+        ""consulting_issue_type"": null,
+        ""consulting_issue_description"": null,
+    }
+}",send_message_to_user,"{""agent_message"": ""沒問題，感謝提供～請問有什麼需要我協助的呢？有任何問題想要諮詢的話都可以在這邊提出唷！忙碌時會較晚回覆，還請見諒!!!""}",自我介紹
+send_message_to_user,"{""user_message"": ""{email}""}",update_user_profile,"{
+  ""request_json"": {
+    ""customer_name"": ""不提供"",
+    ""customer_email"": ""{customer_email}""
+  }
+}",自我介紹
+update_user_profile,"{
+    ""status"": ""success"",
+    ""data"": {
+        ""customer_name"": 不提供,
+        ""customer_phone_number"": null,
+        ""customer_email"": ""{customer_email},
+        ""consulting_product"": null,
+        ""consulting_purchase_channel"": null,
+        ""consulting_issue_type"": null,
+        ""consulting_issue_description"": null,
+    }
+}",send_message_to_user,"{""agent_message"": ""沒問題，感謝提供～請問有什麼需要我協助的呢？有任何問題想要諮詢的話都可以在這邊提出唷！忙碌時會較晚回覆，還請見諒!!!""}",自我介紹
+send_message_to_user,"{""user_message"": ""只能給 Email 可以嗎""}",send_message_to_user,"{""agent_message"": ""可以的！請問您的 Email 是什麼呢？""}",自我介紹
+send_message_to_user,"{""user_message"": ""只能給名字可以嗎""}",send_message_to_user,"{""agent_message"": ""可以的！請問您的姓名是什麼呢？""}",自我介紹
+send_message_to_user,"{""user_message"": ""墨子的產品有哪些分類？""}",send_message_to_user,"{""agent_message"": ""我們的產品主要有行動電源、保護貼、充電配件以及生活科技等領域。""}",產品問題
+send_message_to_user,"{""user_message"": ""你們的產品有哪些？""}",send_message_to_user,"{""agent_message"": ""我們的產品列表：
+1. 行動電源：
+太空艙：輕巧多功能口袋行動電源：提供多種顏色選擇。
+萬能充Pro：多功能五合一行動電源：可作為行動電源、充電器、手機支架等。
+萬能充MAX：支援DNC雙向快充技術。
+2. 保護貼與鏡頭保護：
+無色抗藍光晶霧貼：適用於iPhone和iPad，提供全透明抗藍光功能。
+防窺晶霧貼：獨家專利，保護隱私。
+藍寶石鏡頭貼：提供鏡頭保護。
+3. 充電線與轉接線：
+蘋果MFi認證編織傳輸充電線：包括USB-A to Lightning和USB-C to Lightning。
+Type-C to HDMI影音轉接線。
+4. 其他產品：
+冰能充：磁吸無線充手機散熱器：半導體散熱，適合電競手遊。
+折疊式蒸汽掛燙機。
+抗震收納包。
+LED無線人體感應燈。
+4合1 Type-C HUB 集線器。
+懸浮月球燈2代無線充電版。
+獨家專利真空吸盤手機支架。""}",產品問題
+send_message_to_user,"{""user_message"": ""你們有哪些行動電源？""}",send_message_to_user,"{""agent_message"": ""太空艙：輕巧多功能口袋行動電源：提供多種顏色選擇。
+萬能充Pro：多功能五合一行動電源：可作為行動電源、充電器、手機支架等。
+萬能充MAX：首款全模組化行動電源<支援DNC雙向快充技術。""}",產品問題
+send_message_to_user,"{""user_message"": ""推薦哪款行動電源？""}",send_message_to_user,"{""agent_message"": ""如果您經常會出差或長途旅行，我會推薦萬能充Pro喔～萬能充Pro是五合一的行動電源，支援無線充電、MagSafe 磁吸式充電，最大15W無線充電。自帶AC插頭、Lightning和Type-C充電線，還有手機架。可同時充電五台設備，包括USB-A、Type-C、Lightning和無線充電。且具備8大保護機制，通過國家安全認證。但如果你想輕鬆出行，太空艙這款一款輕巧多功能口袋行動電源是最好的選擇。我們採用360°三段式專利支架，適合自拍和觀看影片。支援智慧快充，最高18W PD充電。自帶抽屜式充電頭和摺疊式AC插頭，方便攜帶。""}",產品問題
+send_message_to_user,"{""user_message"": ""有哪幾款行動電源""}",send_message_to_user,"{""agent_message"": ""太空艙：輕巧多功能口袋行動電源：提供多種顏色選擇。
+萬能充Pro：多功能五合一行動電源：可作為行動電源、充電器、手機支架等。
+萬能充MAX：首款全模組化行動電源<支援DNC雙向快充技術。""}",產品問題
+send_message_to_user,"{""user_message"": ""萬能充Pro和太空艙有什麼差別""}",send_message_to_user,"{""agent_message"": ""萬能充Pro適合需要長時間充電多台設備的使用者，而太空艙則適合輕便攜帶、短暫外出的需求喔～""}",產品問題
+send_message_to_user,"{""user_message"": ""萬能充Pro是什麼？""}",send_message_to_user,"{""agent_message"": ""萬能充Pro是五合一的行動電源，支援無線充電、MagSafe 磁吸式充電，最大15W無線充電。自帶AC插頭、Lightning和Type-C充電線，還有手機架。可同時充電五台設備，包括USB-A、Type-C、Lightning和無線充電。且具備8大保護機制，通過國家安全認證。""}",產品問題
+send_message_to_user,"{""user_message"": ""太空艙是什麼？""}",send_message_to_user,"{""agent_message"": ""太空艙是一款輕巧多功能口袋行動電源。我們採用360°三段式專利支架，適合自拍和觀看影片。
+支援智慧快充，最高18W PD充電。自帶抽屜式充電頭和摺疊式AC插頭，方便攜帶。還提供多種顏色選擇，如紳士黑、冰河白、夏蒂綠和海東藍。""}",產品問題
+send_message_to_user,"{""user_message"": ""萬能充 Max 是什麼？""}",send_message_to_user,"{""agent_message"": ""萬能充Max是墨子首款全模組化行動電源  。實現全機配件模組化，可分離使用替60w以下筆電供電 、新增手錶充電槽，可替手機、Apple Watch、耳機充電！徹底將『內建充電線』變成可更換耗材，換線就好不換行充！減少電子垃圾""}",產品問題
+send_message_to_user,"{""user_message"": ""萬能充 Max 是什麼？""}",send_message_to_user,"{""agent_message"": ""萬能充Max是墨子首款全模組化行動電源  。『獨家DNC雙向快充技術』可達最高60W MAX，擺脫內建線限制，讓充電更快速！且具備10000mAh大容量， iPhone16 為例 0%-100%可充1-2次""}",產品問題
+send_message_to_user,"{""user_message"": ""萬能充 Max 是什麼？""}",send_message_to_user,"{""agent_message"": ""萬能充Max是墨子首款全模組化行動電源  。濃縮 45W GaN 氮化鎵，打造 28mm 超薄變壓器，且採用獨創BMS主動式電池管理提供整體安全性80%""}",產品問題
+send_message_to_user,"{""user_message"": ""哪一款行動電源最適合長途旅行""}",send_message_to_user,"{""agent_message"": ""我會推薦萬能充Pro喔！因為萬能充Pro擁有10,000mAh的大容量，而且它自帶AC插頭、Lightning和Type-C充電線，支援全球電壓且能夠同時充電多達五台設備，非常適合需要為多個裝置充電的國際旅行。""}",產品問題
+send_message_to_user,"{""user_message"": ""哪一款行動電源重量最輕""}",send_message_to_user,"{""agent_message"": ""如果您有輕量出行的需求，太空艙是最佳選擇喔～它是攜帶型輕巧多功能口袋行動電源，重量僅為115公克，非常適合輕便出行。""}",產品問題
+send_message_to_user,"{""user_message"": ""哪一款行動電源最適合用於工作旅行""}",send_message_to_user,"{""agent_message"": ""如果你正在尋找適合工作旅行的行動電源，萬能充Pro會是最好的選擇喔～我們的萬能充Pro不僅是一款行動電源，還內建充電線、磁吸無線充電、變壓器和手機支架，能夠同時充電多達五台設備，非常適合商務旅行中需要為多個裝置充電的情況。它還支援100V-240V的寬電壓範圍，無需額外攜帶變壓器就可以讓您輕鬆國際旅行。""}",產品問題
+send_message_to_user,"{""user_message"": ""有磁吸功能的行動電源有哪些？""}",send_message_to_user,"{""agent_message"": ""如果您要找有磁吸功能的行動電源，我會推薦您萬能充Pro 或萬能充Ｍax喔～太空艙雖然體積輕巧，但它不支援無線充電功能，可能不符合您的需求""}",產品問題
+send_message_to_user,"{""user_message"": ""萬能充Pro可以充平板或筆電嗎？""}",send_message_to_user,"{""agent_message"": ""您好，萬能充Pro可以用來充平板，但由於筆電的功率通常在48-65W之間，萬能充Pro的輸出功率較低，因此不適用於筆電充電。""}",產品問題
+send_message_to_user,"{""user_message"": ""萬能充Pro可以當插頭使用嗎？""}",send_message_to_user,"{""agent_message"": ""行動電源可以直接當插頭使用，但長期這樣操作會影響電池壽命。若因使用方式不當導致損壞，將不包含在非人為保固範圍內。建議先充飽電，再用行動電源為設備充電喔！""}",產品問題
+send_message_to_user,"{""user_message"": ""可將萬能充Pro當插頭使用嗎?""}",send_message_to_user,"{""agent_message"": ""您好，我們的多功能行動電源(太空艙/萬能充)可以插著插頭，同時幫設備充電這個模式下的話，為保安全充電速度會比較慢。不過這樣長期使用，對電池健康和壽命比較有影響。 想好好保養的話，建議先把行動電源充飽飽再來幫您的設備充電。""}",產品問題
+send_message_to_user,"{""user_message"": ""萬能充Pro可以充電手錶或耳機嗎？""}",send_message_to_user,"{""agent_message"": ""部分小電流設備（如耳機）在高瓦數充電時可能會觸發保護機制自動斷電。建議您使用原廠充電線來測試是否能正常充電。""}",產品問題
+send_message_to_user,"{""user_message"": ""萬能充Pro可以充筆電嗎？""}",send_message_to_user,"{""agent_message"": ""萬能充Pro的輸出功率為10W，而筆電通常需要48-65W的功率，因此不建議用來充筆電。""}",產品問題
+send_message_to_user,"{""user_message"": ""萬能充Pro可以替筆電充電嗎?""}",send_message_to_user,"{""agent_message"": ""不行! 由於筆電所需的充電瓦數較高，萬能充無法替筆電充電喔！""}",產品問題
+send_message_to_user,"{""user_message"": ""萬能充Pro可以充智慧手錶嗎？""}",send_message_to_user,"{""agent_message"": ""您好，手錶的部分 要使用外接線唷~無法使用無線充喔～""}",產品問題
+send_message_to_user,"{""user_message"": ""iPad可以用萬能充Pro充電嗎？""}",send_message_to_user,"{""agent_message"": ""iPad需20W輸出孔，而萬能充Pro自帶線最高10W，可能僅減緩掉電速度。建議使用外接線或原廠設備充電，因為耗能較小時就會往上充電，ipad本身的電池也較大，所以上升的％數會較不明顯""}",產品問題
+send_message_to_user,"{""user_message"": ""萬能充 Max 可以充筆電嗎？""}",send_message_to_user,"{""agent_message"": ""可以的，分離式插頭，可以接在插座上替65w以下筆電充電""}",產品問題
+send_message_to_user,"{""user_message"": ""萬能充Max可以替筆電充電嗎?""}",send_message_to_user,"{""agent_message"": ""可以的，分離式插頭，可以接在插座上替65w以下筆電充電""}",產品問題
+send_message_to_user,"{""user_message"": ""萬能充Max可以充智慧手錶嗎？""}",send_message_to_user,"{""agent_message"": ""可以的，萬能充MAX支援Apple Watch無線充電喔!""}",產品問題
+send_message_to_user,"{""user_message"": ""太空艙可以當插頭使用嗎？""}",send_message_to_user,"{""agent_message"": ""不建議將太空艙直接當插頭使用喔～因為長期這樣操作會影響電池壽命。若因使用方式不當導致損壞，將不包含在非人為保固範圍內。建議先充飽電，再用行動電源為設備充電喔！""}",產品問題
+send_message_to_user,"{""user_message"": ""太空艙可以充充智慧手錶嗎？""}",send_message_to_user,"{""agent_message"": ""可以喔～手錶的部分，要使用外接線唷~""}",產品問題
+send_message_to_user,"{""user_message"": ""太空艙可以充電手錶或耳機嗎？""}",send_message_to_user,"{""agent_message"": ""部分小電流設備（如耳機）在高瓦數充電時可能會觸發保護機制自動斷電。建議您使用原廠充電線來測試是否能正常充電。""}",產品問題
+send_message_to_user,"{""user_message"": ""萬能充𝗠𝗔𝗫很厲害嗎?""}",send_message_to_user,"{""agent_message"": ""萬能充max讓充電器、行動電源、充電線可以隨意搭配
+打造全模組化多功能行動電源，將徹底解決所有萬能充的痛！
+1. 拆開充電器:
+首款可分離45W 氮化鎵超薄變壓器（Planar Tranformer）
+可充筆電，超快速！
+2. 拆開行動電源:
+10000mAh行動電源秒變磁吸無線行充，手機、耳機、手錶一次搞定！
+3. 拆開充電線:
+再也不怕充電線壞掉需要維修！
+一對二掛繩充電線可以直接拿來搭配充電器充筆電
+4. 合起來
+『萬能充𝗠𝗔𝗫』插上插座，一邊幫手機快充一邊幫行充快充
+僅增加2%萬能充體積，實現最便利且最多樣的充電模式。""}",產品問題
+send_message_to_user,"{""user_message"": ""太空艙初次使用需要特別注意什麼嗎？""}",send_message_to_user,"{""agent_message"": ""太空艙在出廠前皆經過充放電測試，因此內部會有部分電量。您可以直接使用，或先充飽電再使用喔！""}",產品問題
+send_message_to_user,"{""user_message"": ""萬能充Pro初次使用需要特別注意什麼嗎？""}",send_message_to_user,"{""agent_message"": ""萬能充Pro在出廠前皆經過充放電測試，因此內部會有部分電量。您可以直接使用，或先充飽電再使用喔！""}",產品問題
+send_message_to_user,"{""user_message"": ""第一次使用，需要先將太空艙充飽嗎?""}",send_message_to_user,"{""agent_message"": ""太空艙在出廠前都會先經過充電、放電測試，所以會存有部分電量。根據自己的需求，直接使用或充飽飽後再使用，都可以喲！""}",產品問題
+send_message_to_user,"{""user_message"": ""第一次使用，需要先將萬能充Pro充飽嗎?""}",send_message_to_user,"{""agent_message"": ""萬能充Pro 在出廠前都會先經過充電、放電測試，所以會存有部分電量。根據自己的需求，直接使用或充飽飽後再使用，都可以喲！""""}",產品問題
+send_message_to_user,"{""user_message"": ""到不同國家旅行電壓不同可以充嗎？""}",send_message_to_user,"{""agent_message"": ""請問您想詢問的是萬能充Pro還是太空艙呢？萬能充的話是 100v-240V寬幅電壓，適應不同國家電壓喔""}",產品問題
+send_message_to_user,"{""user_message"": ""你們的行動電源可以帶上飛機嗎?""}",send_message_to_user,"{""agent_message"": ""近期因部分航空公司登機時強制規範行動電源需標示瓦時Wh，出國前請確認您的行動電源電芯容量是否有標示Wh，若無標示，可填寫我們的表單索取標示貼紙。https://moztech.co/V9tO2。
+行動電源攜帶規範依各航空公司公告為主，建議大家出國前先自行向與搭乘航空公司確認相關條款，實際狀況需以現場地勤人員判斷為主，我們無法保證使用貼紙覆蓋可免去被丟棄之風險！
+另外，目前墨子官網、台北三創體驗店的萬能充pro和太空艙皆有表示Wh喔！想購入的朋友們免擔心。
+如有其他問題，請聯絡官方line帳號@moztech，將有專員為您服務。""}",產品問題
+send_message_to_user,"{""user_message"": ""{product}可以帶上飛機嗎？""}",send_message_to_user,"{""agent_message"": ""{product}可以隨身攜帶登機，但無法托運。""}",產品問題
+send_message_to_user,"{""user_message"": ""Wh標示貼紙 ""}",send_message_to_user,"{""agent_message"": ""因部分航空公司登機時已強制規範行動電源需標示瓦時Wh，出國前請確認您的{product}電芯容量是否有標示Wh，若無標示，可我們的表單索取標示貼紙，建議將貼紙貼於行動電源參數面直接覆蓋，讓您在登機檢查時更為便利。
+https://docs.google.com/forms/d/e/1FAIpQLSext_fhaHC4zqBjaayZPKjm9yVysEeLokYI3Y9pdL0zcW6cDA/viewform
+*行動電源攜帶規範依各航空公司公告為主，出國前建議先自行向航空公司確認相關條款。實際狀況需以現場地勤人員判斷為主，無法保證使用貼紙覆蓋可免去被丟棄之風險。""}",產品問題
+send_message_to_user,"{""user_message"": ""為什麼行動電源會有聲音？""}",send_message_to_user,"{""agent_message"": ""行動電源內部的DC-DC變換電路在運作時可能會產生微弱的振盪聲，這是正常現象，請放心使用。""}",產品問題
+send_message_to_user,"{""user_message"": ""HQ5+是什麼？""}",send_message_to_user,"{""agent_message"": ""HQ5+是MOZTECH品牌的快充協議。""}",產品問題
+send_message_to_user,"{""user_message"": ""有哪些保護貼可以選？""}",send_message_to_user,"{""agent_message"": ""我們提供多種保護貼選擇，包括：
+1. 晶霧貼系列
+電競晶霧貼：適合電競使用，提供霧面效果。
+電競防窺晶霧貼：防窺設計，保護隱私。
+護眼晶霧貼：抗藍光功能，有效阻隔415nm-455nm的藍光達50%。
+軍規晶霧貼：強化結構，提供額外保護。
+2. 無色抗藍光晶霧貼
+這款保護貼具有超透霧面效果，同時提供9H硬度的保護。
+3. 防窺晶霧貼
+適用於iPhone X系列等，內含保護貼、貼膜組合包和貼膜神器。
+4. 藍寶石鏡頭保護貼
+鈦合金製成，莫式硬度9M，提供極致防護。""}",產品問題
+send_message_to_user,"{""user_message"": ""你們有哪些保護貼？""}",send_message_to_user,"{""agent_message"": ""我們提供多種保護貼選擇，包括：
+1. 晶霧貼系列
+電競晶霧貼：適合電競使用，提供霧面效果。
+電競防窺晶霧貼：防窺設計，保護隱私。
+護眼晶霧貼：抗藍光功能，有效阻隔415nm-455nm的藍光達50%。
+軍規晶霧貼：強化結構，提供額外保護。
+2. 無色抗藍光晶霧貼
+這款保護貼具有超透霧面效果，同時提供9H硬度的保護。
+3. 防窺晶霧貼
+適用於iPhone X系列等，內含保護貼、貼膜組合包和貼膜神器。
+4. 藍寶石鏡頭保護貼
+鈦合金製成，莫式硬度9M，提供極致防護。""}",產品問題
+send_message_to_user,"{""user_message"": ""有哪幾款保護貼？""}",send_message_to_user,"{""agent_message"": ""我們提供多種保護貼選擇，包括：
+1. 晶霧貼系列
+電競晶霧貼：適合電競使用，提供霧面效果。
+電競防窺晶霧貼：防窺設計，保護隱私。
+護眼晶霧貼：抗藍光功能，有效阻隔415nm-455nm的藍光達50%。
+軍規晶霧貼：強化結構，提供額外保護。
+2. 無色抗藍光晶霧貼
+這款保護貼具有超透霧面效果，同時提供9H硬度的保護。
+3. 防窺晶霧貼
+適用於iPhone X系列等，內含保護貼、貼膜組合包和貼膜神器。
+4. 藍寶石鏡頭保護貼
+鈦合金製成，莫式硬度9M，提供極致防護。""}",產品問題
+send_message_to_user,"{""user_message"": ""哪一款保護貼最適合用於電競""}",send_message_to_user,"{""agent_message"": ""如果您是電競玩家，我超推晶霧貼電競膜!!! 這也是我最愛用的電競膜!。這款保護貼結合了清晰的視覺效果、滑順的手感和強大的保護能力。採用台灣獨創的細霧技術，提供清晰的視覺體驗，減少霧度對畫面的影響。而且保護貼表面非常滑順，減少指紋殘留，適合長時間使用手機的電競玩家。具有奈米抗汗凝水和抗指紋功能，確保在激烈的電競過程中不會受到影響。提供9H硬度的保護，能夠承受25kg的壓力，確保螢幕的清晰度。""}",產品問題
+send_message_to_user,"{""user_message"": ""保護貼哪一款最適合用於護眼""}",send_message_to_user,"{""agent_message"": ""如果您和我一樣是長時間使用螢幕的族群，無色抗藍光晶霧貼非常適合您喔。這款保護貼有效阻隔415nm-455nm的藍光達50%，減少長時間使用螢幕對眼睛的傷害。採用日本京帝國膠廠研發的透明無色抗藍光膠層，能夠保持螢幕的原始色彩，幾乎無色偏。適合用於護眼。""}",產品問題
+send_message_to_user,"{""user_message"": ""保護貼哪一款最耐用""}",send_message_to_user,"{""agent_message"": ""晶霧貼系列是我們公認最耐用的選擇喔～我們使用從日本原裝進口的NSG認證授權玻璃板硝子，高鋁玻璃一體成形，無縫隙更耐用。擁有9H高硬度，能夠防止日常刮痕。使用2.5D技術，能夠完美貼合手機螢幕，減少與保護殼的壓膜問題。具有疏水疏油鍍膜層，能夠有效減少指紋和油脂殘留。""}",產品問題
+send_message_to_user,"{""user_message"": ""哪一款保護貼有高透效果""}",send_message_to_user,"{""agent_message"": ""無色抗藍光晶霧貼採用日本進口的五層復合式全透明抗藍光膠，能有效阻隔有害藍光同時保持高透不泛黃。它使用台灣獨創的細霧技術，提供超高透效果，與裸機使用幾乎一樣喔～""}",產品問題
+send_message_to_user,"{""user_message"": ""晶霧貼的防窺原理是什麼？""}",send_message_to_user,"{""agent_message"": ""防窺的設計類似百葉窗，透過微小的結構來控制視角，避免側視窺探。螢幕上的點點分佈於整片防窺晶霧貼，類似百葉窗的轉軸原理。""}",產品問題
+send_message_to_user,"{""user_message"": ""晶霧貼防窺效果好嗎？""}",send_message_to_user,"{""agent_message"": ""防窺的理念有點類似像百葉窗的設計，透過轉軸來轉動葉片，並可隨意調節角度，那您說的螢幕上的一點一點是遍佈整片防窺晶霧貼呦，螢幕上的點點的就跟百葉窗的轉軸是同個理念。""}",產品問題
+send_message_to_user,"{""user_message"": ""晶霧貼可以用酒精清潔嗎？""}",send_message_to_user,"{""agent_message"": ""您好，不建議長期使用酒精清潔喔！酒精具有侵蝕性，長期使用可能會影響晶霧貼的耐用性。""}",產品問題
+send_message_to_user,"{""user_message"": ""軍規晶霧貼的滑順度如何？""}",send_message_to_user,"{""agent_message"": ""我們的鍍膜是雙層式真空濺鍍，比前一代晶霧貼的滑順度提高兩倍喔！""}",產品問題
+send_message_to_user,"{""user_message"": ""軍規晶霧貼的顆粒感如何？""}",send_message_to_user,"{""agent_message"": ""您好，軍規晶霧貼的硬度較高，因此表面處理無法像一般晶霧貼做到更深層的蝕刻。其材質硬度與康寧玻璃相近，所以在高解析度螢幕下可能會感覺到些微顆粒感。""}",產品問題
+send_message_to_user,"{""user_message"": ""你們有提供代貼服務嗎？""}",send_message_to_user,"{""agent_message"": ""您好，目前團購沒有提供線上購買後至門市貼膜的活動。如果您是在非官網購買，請參考當地門市的貼膜收費標準喔！""}",產品問題
+send_message_to_user,"{""user_message"": ""第一次使用晶霧貼，覺得霧面效果很強？""}",send_message_to_user,"{""agent_message"": ""霧面保護貼的確會比亮面稍微霧一些。如果是防窺＋霧面的款式，螢幕亮度可能會再降低一些，但我們的設計主打高透光，透度與解析度相較市面產品更高喔！""}",產品問題
+send_message_to_user,"{""user_message"": ""晶霧貼的超疏水疏油塗層效果可以維持多久？""}",send_message_to_user,"{""agent_message"": ""我們採用蝕刻技術，基本上疏水疏油效果可以持續1年以上。""}",產品問題
+send_message_to_user,"{""user_message"": ""晶霧貼有升級嗎？""}",send_message_to_user,"{""agent_message"": ""是的，我們最新款的晶霧貼使用了升級版的Glanova材質，霧度值測試為0.057，並採用高鋁無閃技術，使得霧度值更加穩定。""}",產品問題
+send_message_to_user,"{""user_message"": ""晶霧貼會影響前鏡頭清晰度嗎?""}",send_message_to_user,"{""agent_message"": ""晶霧貼的特殊工藝（防窺、霧面、抗藍光）都有避開鏡頭區域！ 
+既能保護前鏡頭，也不會影響相機拍出來的照片。""}",產品問題
+send_message_to_user,"{""user_message"": ""你們的產品有MFi認證嗎？""}",send_message_to_user,"{""agent_message"": ""由於MFi認證的設備只能有單一線材，我們的產品無法送審MFi認證，但我們的iPhone充電線是採購自有MFi認證的工廠，品質有保障。""}",產品問題
+send_message_to_user,"{""user_message"": ""產品說明書在哪裡？""}",send_message_to_user,"{""agent_message"": ""我們提供線上說明書，您可以掃描包裝盒背後的QR Code查看，或直接點擊以下連結：https://www.moztech.cc/pages/moztech-%E5%A2%A8%E5%AD%90%E7%A7%91%E6%8A%80-%E7%94%A2%E5%93%81%E8%AA%AA%E6%98%8E%E6%9B%B8?_pos=1&_sid=2b2fc35b2&_ss=r""}",產品問題
+send_message_to_user,"{""user_message"": ""你們的產品產地是哪裡？""}",send_message_to_user,"{""agent_message"": ""我們的產品是在中國組裝，但原物料、設計與品質管控皆由我們的團隊負責，以確保最佳品質，同時維持合理售價。""}",產品問題
+send_message_to_user,"{""user_message"": ""冰能充附贈的充電線是幾公分?""}",send_message_to_user,"{""agent_message"": ""附贈100cm的Type-c to Type-c 電源線。""}",產品問題
+send_message_to_user,"{""user_message"": ""冰能充的外殼材質是什麼？""}",send_message_to_user,"{""agent_message"": ""您好，冰能充的外殼使用的是防火級ABS 塑膠材質喔！""}",產品問題
+send_message_to_user,"{""user_message"": ""沒有開關要怎麼啟動冰能充?""}",send_message_to_user,"{""agent_message"": ""只要接上電源再貼在您的手機後面，它就會自動運轉，開始散熱與無線充電囉！ 
+因為它使用了智慧偵測，只要貼上手機，冰能充就知道該怎麼做了。""}",產品問題
+send_message_to_user,"{""user_message"": ""手機沒有無線充電功能，也可以使用冰能充嗎?""}",send_message_to_user,"{""agent_message"": ""如果您的手機沒有無線充電功能，冰能充會啟動散熱功能，只是不會充電噢。
+ 像平板電腦沒有無線充電，但您可以把冰能充靠上去啟動散熱！""}",產品問題
+send_message_to_user,"{""user_message"": ""MOZTECH X OLIBEAR 電動迷你刮鬍刀可以帶上飛機嗎?""}",send_message_to_user,"{""agent_message"": ""可以，因商品內然鋰電池，記得要放在隨身行李中喔！""}",產品問題
+send_message_to_user,"{""user_message"": ""MOZTECH X OLIBEAR 電動迷你刮鬍刀充電口濕濕的可以充電嗎?""}",send_message_to_user,"{""agent_message"": ""不行，應先將充電口甩乾／風乾再充電，避免造成短路或是損壞。""}",產品問題
+send_message_to_user,"{""user_message"": ""請問LED 無線人體感應燈的亮度是幾流明呢?""}",send_message_to_user,"{""agent_message"": ""您好，亮度分別是：40公分-180lm或23公分-90lm。""}",產品問題
+send_message_to_user,"{""user_message"": ""LED 無線人體感應燈感應距離大概是多遠呢?""}",send_message_to_user,"{""agent_message"": ""感應距離約是3-5m。""}",產品問題
+send_message_to_user,"{""user_message"": ""LED 無線人體感應燈要怎麼安裝?需要鑽孔嗎?""}",send_message_to_user,"{""agent_message"": ""感應燈安裝不須鑽孔。
+
+1. 將附贈磁鐵片吸在燈板上(方便對位)
+2. 再將磁鐵3M背膠撕開
+3. 連燈帶磁鐵黏貼於預安裝牆面
+4. 取下燈板，按壓牆上磁鐵片使其牢固
+
+之後要使用時將燈板吸上去就行囉!""}",產品問題
+send_message_to_user,"{""user_message"": ""23cm燈板可以跟變變燈替換使用嗎?""}",send_message_to_user,"{""agent_message"": ""可以的。23cm燈板就是變變燈替換用燈板。""}",產品問題
+send_message_to_user,"{""user_message"": ""LED 無線人體感應燈多久要充電？""}",send_message_to_user,"{""agent_message"": ""頻率是依據您的使用狀況而定，建議7～15天充電一次！ 
+充飽電後的亮燈時長給您參考：
+1. 40公分規格，約5~7小時 
+2. 23公分規格，約4～5小時 
+3. 變變燈，約4～5小時""}",產品問題
+send_message_to_user,"{""user_message"": ""隨行電動榨汁杯刀頭是什麼材質？""}",send_message_to_user,"{""agent_message"": ""我們家電動隨行榨汁杯的刀頭是採用304食品級不鏽鋼材質，且通過FDA 認證！ ""}",產品問題
+send_message_to_user,"{""user_message"": ""隨行電動榨汁杯可以碎冰嗎?""}",send_message_to_user,"{""agent_message"": ""可以的，10刀頭搭配18000轉/分強力馬達，完全可以打一杯細緻冰沙。""}",產品問題
+send_message_to_user,"{""user_message"": ""隨行電動榨汁杯耐熱到幾度呢?""}",send_message_to_user,"{""agent_message"": ""最高可耐熱到 60°C，盛裝食品時請留意哦！""}",產品問題
+send_message_to_user,"{""user_message"": ""隨行電動榨汁杯杯身是什麼材質?""}",send_message_to_user,"{""agent_message"": ""杯身是PCTG 材質，安全無毒不含雙酚A！""}",產品問題
+send_message_to_user,"{""user_message"": ""隨行電動榨汁杯可以用洗碗機洗嗎?""}",send_message_to_user,"{""agent_message"": ""隨行榨汁杯全機（含杯身）都用清水或洗潔劑手洗就好了！
+不能使用洗碗機，以免損壞機器！""}",產品問題
+send_message_to_user,"{""user_message"": ""Hyper X 萬用吸塵器或Hyper MAX萬用吸塵器的配件可共用嗎?""}",send_message_to_user,"{""agent_message"": ""除了HEPA濾芯與充電底座(僅MAX適用)外，其餘配件都是可以共用的。""}",產品問題
+send_message_to_user,"{""user_message"": ""Hyper MAX 萬用吸塵器或 Hyper X 萬用吸塵器使用噪音會很大嗎?""}",send_message_to_user,"{""agent_message"": ""使用時噪音約≤83db 大約是家庭式卡拉ok的音量喔！""}",產品問題
+send_message_to_user,"{""user_message"": ""你們的蘋果充電線是原廠授權的嗎？""}",send_message_to_user,"{""agent_message"": ""我們販售的蘋果授權線由MFi認證工廠製造，但因蘋果公司不授權多功能產品做MFi認證，內附的Lightning線材未獲得MFi認證。""}",產品問題
+send_message_to_user,"{""user_message"": ""我的真空手機支架，電力無法充電，插上電源約1分鐘就亮綠燈，卸除充電線使用時亮閃爍紅燈，前兩次使用都還正常""}",send_message_to_user,"{""agent_message"": ""請問您購買的是哪一款手機支架呢？我們的手機支架有不同型號和款式，提供的建議可能會有所不同，請幫我確認您的商品是哪一款呢？
+1. 真空吸盤手機支架
+2. Qi2磁吸無線充電盤
+3. Qi2磁吸無線充電盤(風扇款)""}",產品問題
+send_message_to_user,"{""user_message"": ""1""}",update_user_profile,"{
+  ""request_json"": {
+   ""consulting_product"": “真空吸盤手機支架”
+  }
+}",產品問題
+update_user_profile,"{
+    ""status"": ""success"",
+    ""data"": {
+        ""customer_name"": {customer_name},
+        ""customer_phone_number"": null,
+        ""customer_email"": {customer_email},
+        ""consulting_product"": 真空吸盤手機支架,
+        ""consulting_purchase_channel"": null,
+        ""consulting_issue_type"": null,
+        ""consulting_issue_description"": null,
+    }
+}",send_message_to_user,"{""agent_message"": ""請問您使用的充電頭是快充頭嗎?您可以換個充電頭及充電線幫真空吸盤手機支架充電測試看看喔~""}",產品問題
+send_message_to_user,"{""user_message"": ""1. 真空吸盤手機支架""}",update_user_profile,"{
+  ""request_json"": {
+   ""consulting_product"": “真空吸盤手機支架”
+  }
+}",產品問題
+update_user_profile,"{
+    ""status"": ""success"",
+    ""data"": {
+        ""customer_name"": {customer_name},
+        ""customer_phone_number"": null,
+        ""customer_email"": {customer_email},
+        ""consulting_product"": 真空吸盤手機支架,
+        ""consulting_purchase_channel"": null,
+        ""consulting_issue_type"": null,
+        ""consulting_issue_description"": null,
+    }
+}",send_message_to_user,"{""agent_message"": ""請問您使用的充電頭是快充頭嗎?您可以換個充電頭及充電線幫真空吸盤手機支架充電測試看看喔~""}",產品問題
+send_message_to_user,"{""user_message"": ""都有試過了，換插頭、電源線、充電插頭、行動電源，還是不行""}",send_message_to_user,"{""agent_message"": ""好的，想先跟您確認一下目前真空手機架的購買與使用情形： 您是在哪個渠道購買的呢？ 這個真空手機架您大約使用多久了呢？""}",產品問題
+send_message_to_user,"{""user_message"": ""在momo購物買了一個貴公司的磁吸手機支架常常莫名其妙自動關機導致沒吸力掉下來""}",update_user_profile,"{
+  ""request_json"": {
+    ""consulting_purchase_channel"": ""momo購物""
+  }
+}",保固維修
+update_user_profile,"{
+    ""status"": ""success"",
+    ""data"": {
+        ""customer_name"": {customer_name},
+        ""customer_phone_number"": null,
+        ""customer_email"": {customer_email},
+        ""consulting_product"": null,
+        ""consulting_purchase_channel"": ""momo購物"",
+        ""consulting_issue_type"": null,
+        ""consulting_issue_description"": null,
+    }
+}",send_message_to_user,"{""agent_message"": ""請問您購買的是哪一款手機支架呢？我們的手機支架有不同型號和款式，提供的建議可能會有所不同，請幫我確認您的商品是哪一款呢？
+1. 真空吸盤手機支架
+2. Qi2磁吸無線充電盤
+3. Qi2磁吸無線充電盤(風扇款)""}",產品問題
+send_message_to_user,"{""user_message"": ""MOZTECH® 獨家專利真空吸盤手機支架""}",update_user_profile,"{
+  ""request_json"": {
+   ""consulting_product"": “真空吸盤手機支架”
+  }
+}",產品問題
+update_user_profile,"{
+    ""status"": ""success"",
+    ""data"": {
+        ""customer_name"": {customer_name},
+        ""customer_phone_number"": null,
+        ""customer_email"": {customer_email},
+        ""consulting_product"": “真空吸盤手機支架”,
+        ""consulting_purchase_channel"": ""momo購物"",
+        ""consulting_issue_type"": null,
+        ""consulting_issue_description"": null,
+    }
+}",send_message_to_user,"{""agent_message"": ""了解，請問您使用真空吸盤手機支架前有先充飽電嗎? 充飽電的情況下使用多久會遇到這樣的問題呢？""}",產品問題
+send_message_to_user,"{""user_message"": ""我在車上一直充著電.但開車一直掉下來.超危險""}",send_message_to_user,"{""agent_message"": ""了解！那可能是真空吸盤手機支架有異常。想先跟您確認一下目前真空手機架的購買與使用情形：這個真空手機架您大約使用多久了呢？""}",產品問題
+send_message_to_user,"{""user_message"": ""我之前有買你們家的「MOZTECH® 獨家專利真空吸盤手機支架」但他一直吸不停，然後一下就沒電了，這樣好像不太正常⋯請問該如何處理呢？""}",update_user_profile,"{
+  ""request_json"": {
+   ""consulting_product"": “真空吸盤手機支架”
+  }
+}",產品問題
+update_user_profile,"{
+    ""status"": ""success"",
+    ""data"": {
+        ""customer_name"": {customer_name},
+        ""customer_phone_number"": null,
+        ""customer_email"": {customer_email},
+        ""consulting_product"": 真空吸盤手機支架,
+        ""consulting_purchase_channel"": null,
+        ""consulting_issue_type"": null,
+        ""consulting_issue_description"": null,
+    }
+}",send_message_to_user,"{""agent_message"": ""了解，請問您使用真空吸盤手機支架前有先充飽電嗎? 充飽電的情況下使用多久會遇到這樣的問題呢？""}",產品問題
+send_message_to_user,"{""user_message"": ""那請問你之前有遇過顧客有類似狀況，但他成功自己解決的嗎""}",send_message_to_user,"{""agent_message"": ""很抱歉聽到您的困擾。我們真空手機支架確實有可能因為電池電量，導致吸不住的問題。請問您記得當初是在哪裡購買的嗎？因為您有在MOZ Care保固系統登錄過了，您可以在保固系統中查到您的保固啟用時間，以此為購買憑證喔。謝謝您的耐心與理解 🙇‍♂️""}",產品問題
+send_message_to_user,"{""user_message"": ""有充飽 我通常是吸附在桌子上""}",send_message_to_user,"{""agent_message"": ""了解！那可能是真空吸盤手機支架有異常。想先跟您確認一下目前真空手機架的購買與使用情形：這個真空手機架您大約使用多久了呢？""}",保固維修
+send_message_to_user,"{""user_message"": ""我9/12 大概14:00在你們官網上下單的""}",get_current_time,{},產品問題
+get_current_time,"{
+  ""status"": ""success"",
+  ""data"": {
+    ""current_time"": ""{date_time}""
+  }
+}",send_message_to_user,"{""agent_message"": ""非常不好意思！我這邊幫您申請換貨，請您填寫表單登記喔～我們將會盡快協助您處理！完成申請後請將商品連同贈品、隨附文件用乾淨外箱包裝妥善，我們會安排宅配🚚前往取回哦！
+退/換貨申請表：https://moztech.co/C6Ydi""}",退貨/換貨
+send_message_to_user,"{""user_message"": ""我8/12 大概14:00在你們官網上下單的""}",get_current_time,{},產品問題
+get_current_time,"{
+  ""status"": ""success"",
+  ""data"": {
+    ""current_time"": ""{date_time}""
+  }
+}",send_message_to_user,"{""agent_message"": ""了解！請問您當初購買的時候有到我們官網登錄保固嗎？ 您可以在MOZ CARE+線上保固登入系統查詢到您產品序號的保固狀態喔～ 登入保固網址：https://moztech.co/t2GQV""}",保固維修
+send_message_to_user,"{""user_message"": ""我是{date}在你們官網上下單的""}",get_current_time,{},產品問題
+get_current_time,"{
+  ""status"": ""success"",
+  ""data"": {
+    ""current_time"": ""{date_time}""
+  }
+}",send_message_to_user,"{""agent_message"": ""了解！請問您當初購買的時候有到我們官網登錄保固嗎？ 您可以在MOZ CARE+線上保固登入系統查詢到您產品序號的保固狀態喔～ 登入保固網址：https://moztech.co/t2GQV""}",保固維修
+send_message_to_user,"{""user_message"": ""我是{date}在你們官網上下單的""}",get_current_time,{},產品問題
+get_current_time,"{
+  ""status"": ""success"",
+  ""data"": {
+    ""current_time"": ""{date_time}""
+  }
+}",send_message_to_user,"{""agent_message"": ""非常不好意思！我這邊幫您申請換貨，請您填寫表單登記喔～我們將會盡快協助您處理！完成申請後請將商品連同贈品、隨附文件用乾淨外箱包裝妥善，我們會安排宅配🚚前往取回哦！
+退/換貨申請表：https://moztech.co/C6Ydi""}",退貨/換貨
+send_message_to_user,"{""user_message"": ""我才剛在官網購買，剛拿到的""}",get_current_time,{},產品問題
+get_current_time,"{
+  ""status"": ""success"",
+  ""data"": {
+    ""current_time"": ""{date_time}""
+  }
+}",send_message_to_user,"{""agent_message"": ""非常不好意思！我這邊幫您申請換貨，請您填寫表單登記喔～我們將會盡快協助您處理！完成申請後請將商品連同贈品、隨附文件用乾淨外箱包裝妥善，我們會安排宅配🚚前往取回哦！
+退/換貨申請表：https://moztech.co/C6Ydi""}",退貨/換貨
+send_message_to_user,"{""user_message"": ""大概用了半年""}",send_message_to_user,"{""agent_message"": ""了解！請問您當初購買的時候有到我們官網登錄保固嗎？ 您可以在MOZ CARE+線上保固登入系統查詢到您產品序號的保固狀態喔～ 
+登入保固網址：https://moztech.co/t2GQV""}",保固維修
+send_message_to_user,"{""user_message"": ""大概用了幾週""}",send_message_to_user,"{""agent_message"": ""了解！請問您當初購買的時候有到我們官網登錄保固嗎？ 您可以在MOZ CARE+線上保固登入系統查詢到您產品序號的保固狀態喔～ 登入保固網址：https://moztech.co/t2GQV""}",保固維修
+send_message_to_user,"{""user_message"": ""大概用了幾週""}",get_current_time,{},產品問題
+get_current_time,"{
+  ""status"": ""success"",
+  ""data"": {
+    ""current_time"": ""{date_time}""
+  }
+}",send_message_to_user,"{""agent_message"": ""了解！請問您當初購買的時候有到我們官網登錄保固嗎？ 您可以在MOZ CARE+線上保固登入系統查詢到您產品序號的保固狀態喔～ 登入保固網址：https://moztech.co/t2GQV""}",保固維修
+send_message_to_user,"{""user_message"": ""大概2-3週""}",send_message_to_user,"{""agent_message"": ""了解！請問您當初購買的時候有到我們官網登錄保固嗎？ 您可以在MOZ CARE+線上保固登入系統查詢到您產品序號的保固狀態喔～ 登入保固網址：https://moztech.co/t2GQV""}",保固維修
+send_message_to_user,"{""user_message"": ""大概2-3週""}",get_current_time,{},產品問題
+get_current_time,"{
+  ""status"": ""success"",
+  ""data"": {
+    ""current_time"": ""{date_time}""
+  }
+}",send_message_to_user,"{""agent_message"": ""了解！請問您當初購買的時候有到我們官網登錄保固嗎？ 您可以在MOZ CARE+線上保固登入系統查詢到您產品序號的保固狀態喔～ 登入保固網址：https://moztech.co/t2GQV""}",保固維修
+send_message_to_user,"{""user_message"": ""幾個月了吧""}",send_message_to_user,"{""agent_message"": ""了解！請問您當初購買的時候有到我們官網登錄保固嗎？ 您可以在MOZ CARE+線上保固登入系統查詢到您產品序號的保固狀態喔～ 登入保固網址：https://moztech.co/t2GQV""}",保固維修
+send_message_to_user,"{""user_message"": ""幾個月了吧""}",get_current_time,{},產品問題
+get_current_time,"{
+  ""status"": ""success"",
+  ""data"": {
+    ""current_time"": ""{date_time}""
+  }
+}",send_message_to_user,"{""agent_message"": ""了解！請問您當初購買的時候有到我們官網登錄保固嗎？ 您可以在MOZ CARE+線上保固登入系統查詢到您產品序號的保固狀態喔～ 登入保固網址：https://moztech.co/t2GQV""}",保固維修
+send_message_to_user,"{""user_message"": ""用了一陣子""}",send_message_to_user,"{""agent_message"": ""了解！請問您當初購買的時候有到我們官網登錄保固嗎？ 您可以在MOZ CARE+線上保固登入系統查詢到您產品序號的保固狀態喔～ 登入保固網址：https://moztech.co/t2GQV""}",保固維修
+send_message_to_user,"{""user_message"": ""用了一陣子""}",get_current_time,{},產品問題
+send_message_to_user,"{""user_message"": ""幾個月了吧""}",send_message_to_user,"{""agent_message"": ""了解！請問您當初購買的時候有到我們官網登錄保固嗎？ 您可以在MOZ CARE+線上保固登入系統查詢到您產品序號的保固狀態喔～ 登入保固網址：https://moztech.co/t2GQV""}",保固維修
+send_message_to_user,"{""user_message"": ""蠻久的了""}",send_message_to_user,"{""agent_message"": ""了解！請問您當初購買的時候有到我們官網登錄保固嗎？ 您可以在MOZ CARE+線上保固登入系統查詢到您產品序號的保固狀態喔～ 登入保固網址：https://moztech.co/t2GQV""}",保固維修
+send_message_to_user,"{""user_message"": ""不好意思，我沒有序號，沒注意到要領取保固序號，抱歉""}",send_message_to_user,"{""agent_message"": ""您好，產品序號在商品拉出的支架處上有，登保教學在說明書最後一頁有說明呦~""}",保固維修
+send_message_to_user,"{""user_message"": ""我沒有產品序號耶～""}",send_message_to_user,"{""agent_message"": ""您好，產品序號在商品拉出的支架處上有，登保教學在說明書最後一頁有說明呦~""}",保固維修
+send_message_to_user,"{""user_message"": ""哪裡有產品序號？""}",send_message_to_user,"{""agent_message"": ""您好，您可以在包裝隨附的小藍卡或真空吸盤手機支架拉出的支架處上找到喔，登保教學在說明書最後一頁有說明呦~""}",保固維修
+send_message_to_user,"{""user_message"": ""我沒看到有小藍卡""}",send_message_to_user,"{""agent_message"": ""無法出示保固卡或卡片遺失的話，會請您補卡以便享有完整保固服務。補卡會跟您酌收$50元補卡費噢～如果確認要補卡的話，要麻煩您幫我補匯$50唷 匯款成功後 提供末五碼/姓名/電話/地址/信箱 待確認到款項後 會協助申請序號  並開立發票給您""}",保固補登
+send_message_to_user,"{""user_message"": ""我好像沒有留小藍卡""}",send_message_to_user,"{""agent_message"": ""無法出示保固卡或卡片遺失的話，會請您補卡以便享有完整保固服務。補卡會跟您酌收$50元補卡費噢～如果確認要補卡的話，要麻煩您幫我補匯$50唷 匯款成功後 提供末五碼/姓名/電話/地址/信箱 待確認到款項後 會協助申請序號  並開立發票給您""}",保固補登
+send_message_to_user,"{""user_message"": ""當初是跟著團購購買的行動電源，不記得有沒有申請加入保固了""}",update_user_profile,"{
+  ""request_json"": {
+    ""consulting_purchase_channel"": ""團購""
+  }
+}",保固維修
+update_user_profile,"{
+    ""status"": ""success"",
+    ""data"": {
+        ""customer_name"": {customer_name},
+        ""customer_phone_number"": null,
+        ""customer_email"": {customer_email},
+        ""consulting_product"": ""{product_name}"",
+        ""consulting_purchase_channel"": null,
+        ""consulting_issue_type"": null,
+        ""consulting_issue_description"": null,
+    }
+}",send_message_to_user,"{""agent_message"": ""了解！感謝提供資訊，查詢保固方式很簡單喔！您只要： 
+登入官網會員＞我的帳戶＞我的保固 就可以看到您登入的商品保固及維修進度等資訊哦 MOZ CARE+保固系統網址：https://moztech.co/t2GQV""}",保固維修
+send_message_to_user,"{""user_message"": ""(傳送圖片)""}",send_message_to_user,"{""agent_message"": ""請稍等，我來幫您確認一下喔～""}",異議處理
+update_user_profile,"{
+    ""status"": ""success"",
+    ""data"": {
+        ""customer_name"": {customer_name},
+        ""customer_phone_number"": null,
+        ""customer_email"": {customer_email},
+        ""consulting_product"": ""{product_name}"",
+        ""consulting_purchase_channel"": null,
+        ""consulting_issue_type"": null,
+        ""consulting_issue_description"": null,
+    }
+}",send_message_to_user,"{""agent_message"": ""了解！感謝提供資訊，查詢保固方式很簡單喔！您只要： 
+登入官網會員＞我的帳戶＞我的保固 就可以看到您登入的商品保固及維修進度等資訊哦 MOZ CARE+保固系統網址：https://moztech.co/t2GQV""}",保固維修
+update_user_profile,"{
+    ""status"": ""success"",
+    ""data"": {
+        ""customer_name"": {customer_name},
+        ""customer_phone_number"": null,
+        ""customer_email"": {customer_email},
+        ""consulting_product"": ""{product_name}"",
+        ""consulting_purchase_channel"": null,
+        ""consulting_issue_type"": null,
+        ""consulting_issue_description"": null,
+    }
+}",send_message_to_user,"{""agent_message"": ""了解！感謝提供資訊，查詢保固方式很簡單喔！您只要： 
+登入官網會員＞我的帳戶＞我的保固 就可以看到您登入的商品保固及維修進度等資訊哦 MOZ CARE+保固系統網址：https://moztech.co/t2GQV""}",保固維修
+send_message_to_user,"{""user_message"": ""登錄過了，我看我的產品還在保固內""}",send_message_to_user,"{""agent_message"": ""我們的{product}保固期是1年喔～根據我們的保固政策，保固內的維修是免費的，若需維修，請填寫維修表單。
+若超過保固期限，您需要維修的話，我們仍可以協助，但會有檢測及維修費用，再麻煩您填寫維修表單，維修前會先提供報價給您確認喔！
+維修表單：https://moztech.co/C6Ydi ""}",保固維修
+send_message_to_user,"{""user_message"": ""登錄過了""}",send_message_to_user,"{""agent_message"": ""我們的{product}保固期是1年喔～根據我們的保固政策，保固內的維修是免費的，若需維修，請填寫維修表單。
+若超過保固期限，您需要維修的話，我們仍可以協助，但會有檢測及維修費用，再麻煩您填寫維修表單，維修前會先提供報價給您確認喔！
+維修表單：https://moztech.co/C6Ydi ""}",保固維修
+send_message_to_user,"{""user_message"": ""我要維修""}",send_message_to_user,"{""agent_message"": ""好的沒問題！這裡提供維修表單給您，申請維修前請先確認已登入保固，我們將會盡快協助您處理！ 小提醒：保固外維修，會有檢測及維修費用，維修前會先提供報價給您確認喔!
+維修表單：https://moztech.co/C6Ydi""}",保固維修
+send_message_to_user,"{""user_message"": ""我已經申請維修了，但還沒收件，請問什麼時候來收？""}",send_message_to_user,"{""agent_message"": ""您好，請提供您的姓名及手機號碼及 Email，我來確認一下喔""}",維修處理
+send_message_to_user,"{""user_message"": ""沒登錄過""}",send_message_to_user,"{""agent_message"": ""那要麻煩您先幫先我登錄一下喔～""}",保固維修
+send_message_to_user,"{""user_message"": ""我忘記有沒有登錄過""}",send_message_to_user,"{""agent_message"": ""那要麻煩您先幫先我登錄一下喔～""}",保固維修
+send_message_to_user,"{""user_message"": ""我忘記什麼時候買的""}",send_message_to_user,"{""agent_message"": ""了解！查詢保固方式很簡單喔！您只要： 
+登入官網會員＞我的帳戶＞我的保固 就可以看到您登入的商品保固及維修進度等資訊哦 MOZ CARE+保固系統網址：https://moztech.co/t2GQV""}",保固維修
+send_message_to_user,"{""user_message"": ""怎麼登錄？""}",send_message_to_user,"{""agent_message"": ""您可以在MOZ CARE+線上保固登入系統登錄您產品序號喔～您只要： 
+登入官網會員＞我的帳戶＞我的保固 就可以進行登錄囉～ 登入保固網址：https://moztech.co/t2GQV""}",保固維修
+send_message_to_user,"{""user_message"": ""沒有保固卡可以維修嗎？""}",send_message_to_user,"{""agent_message"": ""無法出示保固卡或卡片遺失的話，會請您補卡以便享有完整保固服務。補卡會跟您酌收$50元補卡費噢～如果確認要補卡的話，要麻煩您幫我補匯$50唷 匯款成功後 提供末五碼/姓名/電話/地址/信箱 待確認到款項後 會協助申請序號  並開立發票給您""}",保固補登
+send_message_to_user,"{""user_message"": ""保固卡遺失怎麼辦？""}",send_message_to_user,"{""agent_message"": ""無法出示保固卡或卡片遺失的話，會請您補卡以便享有完整保固服務。補卡會跟您酌收$50元補卡費噢～如果確認要補卡的話，要麻煩您幫我補匯$50唷 匯款成功後 提供末五碼/姓名/電話/地址/信箱 待確認到款項後 會協助申請序號  並開立發票給您""}",保固補登
+send_message_to_user,"{""user_message"": ""怎麼看保固序號？""}",send_message_to_user,"{""agent_message"": ""如果您的產品是真空吸盤手機支架，將延伸拉桿拉開，SN 序號即為保固序號喔！如果是其他產品您可以在印有MOZ CARE的保固卡上看到產品序號喔～""}",保固維修
+send_message_to_user,"{""user_message"": ""沒有保固序號怎麼辦？""}",send_message_to_user,"{""agent_message"": ""如果您的產品是真空吸盤手機支架，將延伸拉桿拉開，SN 序號即為保固序號喔！如果是其他產品您可以在印有MOZ CARE的保固卡上看到產品序號喔～""}",保固維修
+send_message_to_user,"{""user_message"": ""(傳送圖片)""}",send_message_to_user,"{""agent_message"": ""您好！感謝提供資訊。請稍等，我來幫您確認一下喔～""}",異議處理
+send_message_to_user,"{""user_message"": ""會開立發票嗎？""}",send_message_to_user,"{""agent_message"": ""在我們家買東西會開立發票喲！
+當訂單出貨且完成付款後，我們會開立雲端電子發票，寄到您下單時提供的Email 信箱；不提供紙本發票～跟我們一起愛地球!
+*小提醒：如果要開載具或統編，結帳時要先在購物車選好發票類型哦！""}",訂購問題
+send_message_to_user,"{""user_message"": ""如何訂購商品？""}",send_message_to_user,"{""agent_message"": ""歡迎在官網自由選購喔！
+商品加入購物車後記得確認品項數量後再結帳嘿～
+*小提醒：運送可以選擇【超商取貨】或【宅配到家】
+*超商取貨（已付款）時店員會跟你對證件名字，購買的時候要記得寫對唷！""}",訂購問題
+send_message_to_user,"{""user_message"": ""付款方式有哪些？""}",send_message_to_user,"{""agent_message"": ""我們家的付款方式有3種：
+1. 信用卡一次付清
+2. 虛擬帳號轉帳
+3. 超商貨到付款
+4. LINE PAY
+*小提醒：訂單中如果有募資商品，不適用超商付款哦～請選其他的付款方式""}",訂購問題
+send_message_to_user,"{""user_message"": ""為什麼無法使用折扣碼？""}",send_message_to_user,"{""agent_message"": ""放心放心，我跟您說明哦～～～
+要使用折扣碼，請記得先登入會員！
+登入會員後，就能享受專屬的折扣優惠
+*小提醒：部分折扣是無法併用的，系統會自動擋下並套用最優惠折扣喔！啦""}",訂購問題
+send_message_to_user,"{""user_message"": ""如何確認訂購／付款成功？""}",send_message_to_user,"{""agent_message"": ""當您完成付款以後，我們會盡快為您備貨、安排寄送! 還會寄一封訂單成立的通知信給您，所以記得檢查您的電子信箱哦！""}",訂購問題
+send_message_to_user,"{""user_message"": ""配送方式有哪些？""}",send_message_to_user,"{""agent_message"": ""我們家的配送方式有2種：
+1. 宅配到府
+2. 超商取貨
+請選擇最方便您的配送方式喲~""}",訂購問題
+send_message_to_user,"{""user_message"": ""運費多少？""}",send_message_to_user,"{""agent_message"": ""訂單金額排除非活動商品後，滿3000元即可享免運優惠，系統會直接幫您折抵喲~
+*非活動商品：例如萬能充Pro、晶霧貼等，商品介紹頁會顯示【☑此商品不參與官網滿三千免運活動】
+如果未滿3000元，在您輸入收件資訊的下一步，系統就會依據您的地址顯示運送方式和運費囉！""}",訂購問題
+send_message_to_user,"{""user_message"": ""商品配送時間？""}",send_message_to_user,"{""agent_message"": ""我們會在您付款完成後約2～3個工作天為您安排出貨‍! 希望快快將商品配送給您喔～（超商貨到付款為訂單成立後2～3個工作天出貨）
+*小提醒：如果遇到以下的情形則會另外安排出貨時間噢：
+1. 訂購商品庫存不足需調貨
+2. 預購商品會依訂單順序出貨
+3. 訂單無法拆單配送，如果訂單中有預購＋現貨，或多個不同時間的預購品，會等所有商品到齊後再出貨哦
+4. 訂購人／收件人資料不完整，會由專人聯絡確認後再出貨""}",訂購問題
+send_message_to_user,"{""user_message"": ""如何查詢配送進度？""}",send_message_to_user,"{""agent_message"": ""放心放心～出貨時我們會寄一封出貨通知信給您，所以記得檢查您的電子信箱哦！也可以登入官網會員查詢訂單狀態喔！""}",訂購問題
+send_message_to_user,"{""user_message"": ""忘記取貨怎麼辦？""}",send_message_to_user,"{""agent_message"": ""超商逾期未取貨或是宅配連續配送失敗的話，商品會退回我們這裡。系統會將這筆訂單取消，要請您重新下單並留意出貨通知哦!已經付款的訂單，我們會在收到退回商品後7個工作天內安排退款給您，請放心哦～
+*小提醒：未完成取貨造成的訂單取消，如果有使用折扣碼將無法返還噢~""}",訂購問題
+send_message_to_user,"{""user_message"": ""七天鑑賞期說明""}",send_message_to_user,"{""agent_message"": ""放心放心～我們家官網購買可享7天鑑賞期！
+*商品未拆封、未使用的話，在7天內可以跟我們聯絡申請退貨哦！
+注意：
+*退貨必須保持所有商品、贈品、附件、包裝、附隨文件或資料完整性
+*7天包含例假日
+*鑑賞期非試用期
+*個人衛生用品拆封即無法退換貨
+*實體門市消費不適用鑑賞期""}",訂購問題
+send_message_to_user,"{""user_message"": ""我的訂單狀態是什麼？""}",send_message_to_user,"{""agent_message"": ""請問您是在官網訂購的嗎？您的訂單號是什麼呢？官網與團購平台為不同系統，團購訂單可透過Moztech官方LINE查詢喔。""}",訂購問題
+send_message_to_user,"{""user_message"": ""我的訂單出貨了沒？""}",send_message_to_user,"{""agent_message"": ""您好，請問您是在官網訂購的嗎？您的訂單號是什麼呢？萬魔未來工學院團購平台與萬魔末來工學院和墨子科技的官網都是不同的平台,因此在官網查詢不到團購訂單是正常的喔～若需查詢團購訂單狀況可加入購買渠道的官方LINE 來幫您處理及查詢喔！""}",訂購問題
+send_message_to_user,"{""user_message"": ""怎麼看我有沒有訂購成功？""}",send_message_to_user,"{""agent_message"": ""訂購完成後，系統會自動寄一封「訂單確認信函」至您的信箱，收到該封確認信函即表示您已訂購成功。或是您可至會員帳戶中查看。""}",訂購問題
+send_message_to_user,"{""user_message"": ""我在蝦皮看到有在賣墨子的產品，這是合法經銷商嗎？ ""}",send_message_to_user,"{""agent_message"": ""您好，蝦皮我們都有配合的經銷商，可以查看商品內文是否有授權經銷並有授權序號的都可以安心購買。""}",訂購問題
+send_message_to_user,"{""user_message"": ""現在有哪些團購的方案嗎？""}",send_message_to_user,"{""agent_message"": ""您好，以團主公告為主喔 我們這邊不會公告喔~~如果有在追的KOL可以跟他們敲碗開團，這樣就有機會再開團唷～""}",訂購問題
+send_message_to_user,"{""user_message"": ""我已經取消訂單，為什麼信用卡還是被扣款？什麼時候會收到退款？""}",send_message_to_user,"{""agent_message"": ""我們會將退款金額退刷至原信用卡帳戶，依銀行間的作業處理約需 7~14 天，可能會因個人信用卡的結帳週期不同而影響退刷款項完成時間，負項可能會列在下期的帳單上。若有問題可以再與我們聯繫!!!""}",訂購問題
+send_message_to_user,"{""user_message"": ""我收到你們的通知說系統有問題，所以被重複扣款？""}",send_message_to_user,"{""agent_message"": ""墨子科技不會透過非官方管道同知您喔～https://help.shopmore.com.tw/
+這邊申訴平台提供給您，您可以到上面申請喔""}",訂購問題
+send_message_to_user,"{""user_message"": ""什麼是 MOZ Care+ ?""}",send_message_to_user,"{""agent_message"": ""MOZ Care+ 是由最了解 MOZTECH 產品的專家為您提供服務與支援。MOZ Care+ 產品都隨附一年有限保固以及免費的諮詢服務。詳細內容您可以參考：會員細則https://www.moztech.cc/pages/warranty-info""}",保固維修
+send_message_to_user,"{""user_message"": ""可以線上刷卡嗎？""}",send_message_to_user,"{""agent_message"": ""僅限台灣地區發行之VISA、Master Card、JCB信用卡。當您在結帳頁面進行信用卡相關資料填寫時，請務必詳實填寫正確資料，以利銀行做信用卡資料的審核。""}",訂購問題
+send_message_to_user,"{""user_message"": ""我可以到門市取貨付款嗎？""}",send_message_to_user,"{""agent_message"": ""可以喔～您只需告知店員真實姓名、手機末三碼，並完成付款即可領取商品。""}",訂購問題
+send_message_to_user,"{""user_message"": ""我沒收到發票""}",send_message_to_user,"{""agent_message"": ""於網站消費開立之統一發票不會主動寄送喔～公司會將發票號碼上傳至政府平台並寄送電子檔到您下單時所填寫的信箱通知您。""}",訂購問題
+send_message_to_user,"{""user_message"": ""如何註冊會員？""}",send_message_to_user,"{""agent_message"": ""1.首頁之「登入/註冊」，再點選「建立帳號」按鈕。
+2.填寫個人基本資料時，請確實填寫表單上的所有欄位。
+*會員的帳號密碼將由您自行設定，請您務必記下您正確的電子信箱及密碼。
+3.仔細閱讀「網站隱私權政策」，並確實瞭解會員的相關權利義務說明後，請點選「建立」。
+4.完成註冊並正式成為 MOZTECH 墨子科技 官方網路會員並於一個小時內寄發「會員註冊成功」信函。
+*備註：因為Yahoo信箱封鎖外部連結導致無法啟用帳號，建議您使用其他信箱進行註冊。""}",訂購問題
+send_message_to_user,"{""user_message"": ""商店點數怎麼累積？""}",send_message_to_user,"{""agent_message"": ""您註冊 MOZTECH 墨子科技官網會員後，登入購物即可享有點數回饋，消費1元回饋1點，100點可折抵1元。
+點數累積僅以消費商品為主，運費等非實體商品之選項皆不包含在累積範疇。
+會員點數會在訂單成立並完成取貨付款後的7天後，將點數直接增新到會員的【會員計畫】內。
+特殊活動累點，會以兩次歸戶，第一筆為一般1倍累點，第二筆為活動加碼贈點。
+ex.活動-會員點數3倍送期間，訂單產品金額$1780，第一筆點數入帳1780點+第二筆點數入帳3560點。""}",訂購問題
+send_message_to_user,"{""user_message"": ""可以宅配/超商取貨嗎？""}",send_message_to_user,"{""agent_message"": ""您可以選擇以下兩種配送方式：
+1.宅配：
+訂購商品若無特殊情事將由 新竹物流 協助寄出，目前無法指定配送日期 / 配送時段，送達時間依宅配公司為主。若逾時未收到(商品寄出後3~5個工作天)，請盡速撥打客服專線與我們聯繫。
+2.超商取貨：
+訂購商品將配送至您指定的超商，商品到達超商後將發送簡訊通知取貨。請務必於取貨期間內前往您所指定的超商取貨，逾期我們將自動退回商品。若仍想保有訂單商品，會需要重新訂購。 *若您急於收件，建議選擇「宅配」較為迅速。""}",訂購問題
+send_message_to_user,"{""user_message"": ""我什麼時候會收到貨？""}",send_message_to_user,"{""agent_message"": ""1.現貨商品:
+我們將會於您收到「訂單確認信」的2~3個工作天(國定假日除外) 內安排商品出貨，送達時間依您選擇的物流方式為主。
+
+2.預購商品:
+訂單中若有預購商品，將待訂單中所有商品到齊後依訂單順序安排出貨。
+訂單中若有兩個不同時間的預購商品，將等訂單中所有商品到齊後安排出貨。
+
+3. 若遇下列因素，將視個別情況安排到貨時間：
+
+(1)訂購商品貨量不足，需另行調貨之訂單。
+(2)訂購人／收件人資料不完整，將由人員確認後安排出貨時間。
+(3)如遇颱風、地震等不可抗拒因素時，於上班日後2～3個工作天內出貨。
+(4)節慶／活動期間因單量較大，將於3～5個工作天內出貨。
+(5)農曆春節期間或連續假期到貨時間，依網站/粉絲專頁公告為主。
+(6)如有上述未詳列之特殊狀況，將視個別由客服人員聯繫說明。
+
+配送範圍：
+僅限於台灣(即台灣本島及澎湖、金門、馬祖)。若配送地址為離島，則依貨運實際作業時間而定。
+
+物流處理費：
+若單筆消費金額達免運門檻時，我們將免費為您宅配到家或是送貨到您指定的超商門市給您。但若單筆訂單未達免運門檻，則將酌收「物流處理費」，因地區不同物流處理費以結帳時顯示金額為準。
+*同一筆訂單之商品恕無法寄送到多個收件地址。若您需要將商品寄送多個收件地址，請您分別成立不同筆訂單，運費之計算也將視個別訂單總金額而定。""}",訂購問題
+send_message_to_user,"{""user_message"": ""退款後，發票怎麼處理？""}",send_message_to_user,"{""agent_message"": ""完成退貨退款後我們將會開立發票折讓單(PDF電子檔)至您下單時使用的 mail，提供給您核銷。""}",訂購問題
+send_message_to_user,"{""user_message"": ""我是在經銷商買的，檢修流程一樣嗎？""}",send_message_to_user,"{""agent_message"": ""經銷通路購買的商品，需請您自行聯繫經銷通路寄回維修喔～其他流程與官網購買相同，仍享有保固，請不用擔心。""}",保固維修
+send_message_to_user,"{""user_message"": ""如果是我把商品弄壞了，能維修嗎？""}",send_message_to_user,"{""agent_message"": ""可以的！但人為因素損壞不在保固範圍內，會需要付檢修費用喔。維修價格如下：
+        •        插座外殼 $490
+        •        電池 $890
+        •        PCDA $590
+        •        線材維修 $590
+
+若保內但因人為損壞，或保外損壞兩個部件以上，可選擇：
+        •        更換良機 $1080
+        •        購買全新機 $1780（享85折優惠）""}",保固維修
+send_message_to_user,"{""user_message"": ""我的{product}訂錯尺寸可以換嗎？""}",send_message_to_user,"{""agent_message"": ""請問您訂購的商品和的訂單號是什麼呢？若商品未開封且外包裝完整，七天內可以退換貨!""}",退貨/換貨
+send_message_to_user,"{""user_message"": ""我的{product}訂錯規格可以換嗎？""}",send_message_to_user,"{""agent_message"": ""請問您訂購的商品和的訂單號是什麼呢？若商品未開封且外包裝完整，七天內可以退換貨!""}",退貨/換貨
+send_message_to_user,"{""user_message"": ""我要退{product}""}",send_message_to_user,"{""agent_message"": ""不好意思，我們只接受整筆訂單退貨，請確保所有商品未開封，並包含：
+1. 所有商品
+2. 贈品與組合內商品
+3. 銷貨明細
+若您確認要退貨，請您提供訂單號喔～
+退貨確認後 5個工作日內，我們會安排宅配收回商品，運費我們吸收。請注意：
+1. 請用 原包裝紙箱 或完整的替代紙箱寄回，勿直接在原包裝上黏貼或書寫。
+2. 若商品有缺件或損毀，退款金額可能會被扣減或退貨申請可能會被拒絕。
+3. 每筆訂單只能退貨或換貨一次，請務必確認所有要退的商品。
+4. 若超過7天才寄回，恕無法受理退貨。
+""}",退貨/換貨
+send_message_to_user,"{""user_message"": ""我退貨後什麼時候會退款給我？""}",send_message_to_user,"{""agent_message"": ""退貨商品回收並檢查無誤後，我們會轉交會計處理，可能需要14個工作天。退款完成後，我們會寄發電子發票折讓單至您的下單 email。
+退款方式：
+信用卡付款 → 退款將刷退至原卡，入帳時間依發卡銀行而定。
+貨到付款 → 退貨時請提供 戶名、銀行、分行、帳號，我們會將款項匯入您的帳戶。
+小提醒：
+• 退貨後若訂單金額 未達免運標準，退款金額會扣除運費。
+• 若使用折價券，退款會按比例扣除相應金額。""}",退貨/換貨
+send_message_to_user,"{""user_message"": ""退款方式與退款時間說明？""}",send_message_to_user,"{""agent_message"": ""收到退貨商品後，我們會先檢查商品狀況，確認無誤後會幫您安排退款!
+*信用卡付款：原信用卡刷退。
+約7~10個工作天完成～因為每個人信用卡結帳週期不同～請您留意接下來2期的信用卡帳單，或直接詢問您的發卡銀行哦！
+*貨到付款：請提供匯款資訊給我們～
+1. 戶名 2. 銀行 3. 銀行分行 4. 帳號
+上面4項資訊都要提供哦～～～
+確認沒問題後約7~10個工作天退款到您提供的帳號~
+*小提醒：如果訂單有使用折價券，退款金額將依使用比例扣除噢。""}",退貨/換貨
+send_message_to_user,"{""user_message"": ""退換貨需要運費嗎？""}",send_message_to_user,"{""agent_message"": ""新品瑕疵換貨請不用擔心，運費會由我們家負責!
+如果辦理退貨後原訂單結帳總金額未達免運標準的話，會扣除運費後退款給您。
+*小提醒：如果不小心少退回商品／零件／贈品等，要請您負擔再次寄回的運費噢～非瑕疵品換貨（限晶霧貼）運費是120元，當您完成申請後，我們會提供您匯款帳號，請您完成轉帳後再聯絡我們提供您的匯款帳號末5碼。我們會安排宅配‍前往跟您交換商品哦‍！""}",退貨/換貨
+send_message_to_user,"{""user_message"": ""退換貨規定與注意事項""}",send_message_to_user,"{""agent_message"": ""退換貨規定和注意事項:
+*請在商品配達後7天內提出申請
+*請保持商品包裝完整，使用原箱或乾淨外箱將配件、包材、彩盒、贈品等妥善包裝
+*請於外箱註明訂單編號，不可以在商品包裝上黏貼膠帶或書寫哦
+*如果有少退商品／零件／贈品等，需請您負擔再次寄回的運費
+*因拆卸使用商品產生損毀、擦傷、刮傷、髒污、包裝破損不完整、配件不齊全等，將無法辦理退換噢
+*基於衛生考量，個人衛生用品拆封後無法退換""}",退貨/換貨
+send_message_to_user,"{""user_message"": ""Lightning線插上去無反應""}",get_product_info_powerbank,{},產品問題
+get_product_info_powerbank,"{
+  ""status"": ""success"",
+  ""data"": {
+    ""MOZTECH_PowerBank"": [
+      {
+        ""Title"": ""MOZTECH® 萬能充MAX"",
+        ""Product Category"": ""PowerBank"",
+        ""Option1 Value"": ""晚鳥(預購)"",
+        ""Option2 Value"": ""星辰白"",
+        ""Variant SKU"": ""4711299273810"",
+        ""Variant Price"": 2180.0,
+        ""Variant Compare At Price"": 2680.0,
+        ""Image Src"": ""https://cdn.shopify.com/s/files/1/0518/9517/3276/files/white_e45c85df-c19b-4651-a6f2-85bd9fe63dc8.jpg?v=1742897594"",
+        ""SEO Description"": ""MOZTECH 耗時兩年打造最完美的「萬能充MAX」 成功解決「全部萬能充的痛」。 讓充電器、充電線、無線行動電源任意搭配，締造「首款全模組化多功能行動電源」，獨家DNC快充技術可達最高60W MAX，首款BMS主動式電池管理提供整體安全性80%"",
+        ""產品概要 (product.metafields.product.intro)"": ""MOZTECH 耗時兩年打造最完美的「萬能充MAX」 成功解決「全部萬能充的痛」。 讓充電器、充電線、無線行動電源任意搭配，締造「首款全模組化多功能行動電源」""
+    },
+      {
+        ""Title"": ""MOZTECH® 太空艙 輕巧多功能口袋行動電源"",
+        ""Product Category"": ""PowerBank"",
+        ""Option1 Value"": ""早鳥(預購)"",
+        ""Option2 Value"": ""Type-C"",
+        ""Variant SKU"": ""4711299271779"",
+        ""Variant Price"": 890.0,
+        ""Variant Compare At Price"": 1290.0,
+        ""Image Src"": ""https://cdn.shopify.com/s/files/1/0518/9517/3276/files/L.png?v=1692331012"",
+        ""SEO Description"": ""MOZTECH 太空艙 即將顛覆你對行動電源的想像。2023年墨子科技新推出輕巧多功能口袋行動電源MOZTECH 太空艙，採用抽屜式的設計推出彈跳充電頭，手機一插即充電，且體積輕巧一手掌握，2支口紅的大小可以輕鬆放進小廢包。5000mAh行動電源MOZTECH 太空艙機身打造獨家專利360度三段式支架，讓大家在使用上更貼近自己的使用情境，特別使用塑鋼材質做為支架，順利申請到專利認證！承重測試使用 iPhone 14 pro max 加裝防摔殼做測試，使用下來完全沒有問題！MOZTECH 太空艙自帶AC插頭，並針對插頭設計做加長與弧面改良，友善美甲使用不傷甲不刮包。MOZTECH 太空艙採用最高M1規格晶片，節能還可以高效、智能辨識所需充電設備！外接孔擁有智慧18W快充系統， 獨家hq5+智慧充電技術，智慧配電配流可以同時充2台設備。為了更符合MOZTECH 太空艙便利體積又輕巧的需求，這次我們採用訂製高倍率電池能提供1.多次的iphone 14pro手機充電。MOZTECH 太空艙首推四個顏色，紳士黑、冰河白、夏蒂綠與海東藍，2種款式安卓、蘋果皆適用！MOZTECH立志打造最完美的科技產品與產品體驗。"",
+        ""產品概要 (product.metafields.product.intro)"": ""•PD快充100W，可支援Macbook、Switch充電及任何Type-C快充裝置\n•120公分線長設計，長度適中，充電不設限\n•使用E-mark智慧晶片，控制電流保障充電線的使用安全\n•高速傳輸，速度高達480Mpbs\n•強化尼龍編織抗磨層，品質全面提升，強固耐用\n•通過嚴格插拔測試，確保免受損，品質保證\n•數據傳輸、設備充電，功能二合一\n•純銅線芯，傳導優、提供高速的同步及充電""
+    },
+      {
+        ""Title"": ""MOZTECH® 萬能充Pro 多功能五合一行動電源(櫻花粉)"",
+        ""Product Category"": ""PowerBank"",
+        ""Option1 Value"": ""櫻花粉-一般包裝"",
+        ""Option2 Value"": null,
+        ""Variant SKU"": ""4711299271540"",
+        ""Variant Price"": 1780.0,
+        ""Variant Compare At Price"": 1980.0,
+        ""Image Src"": ""https://cdn.shopify.com/s/files/1/0518/9517/3276/files/pink_2448ebd1-9af5-450c-ad42-ee856f11e390.png?v=1714458864"",
+        ""SEO Description"": ""MOZTECH 萬能充Pro 來自台灣墨子科技團隊研發 從零到有 是一款非常人性化與非常便利的『多功能行動電源』全機僅不到300g重，萬能充 是 充電器 也是 行動電源 也是 無線充電盤，本身還有一條可以伸縮的掛繩式iPhone充電線，解決了出門必須帶一堆充電線與充電器的困擾，一次可以充到5台設備平板、SWITCH 通通都能應急支援，並且擁有全新的MOZTECH 『M1』智慧晶片 超快速就能將你的手機充滿！全新的高分子鋰離子聚合物電池，容量更高更安全！MOZTECH 前身為MOTECH 第一代萬能深受消費者喜歡，也正因如此我們花了一年半時間重新設計！創造出最理想的產品『萬能充Pro』"",
+        ""產品概要 (product.metafields.product.intro)"": ""•春季限定包裝-絕美櫻花粉\n•台灣設計 二代全新升級\n•20Ｗ超閃充 30分鐘 瞬間回血 充滿50%\n•高分子鋰離子聚合物電池 更安全 轉換率更高！iPhone 可以充3次!\n•掛繩式充電線 瞬間伸長iPhone線 28cm伸縮\n•重大升級！支援 iPhone 磁吸無線充電\n•重大升級！隱欌式手機支架 追劇超方便\n•自帶充電線 iPhone＆TYPE-C 出門一顆搞定\n•全球電壓 100-240V 可另購轉換接頭 出國一次搞定\n•輸出全新升級 Switch、iPad 通通可以充！""
+    }
+    ]
+  }
+}",send_message_to_user,"{""agent_message"": ""請問您購買的是哪一款行動電源呢？我們的行動電源有不同型號和款式，提供的建議可能會有所不同，請幫我確認您的行動電源是： 1. 萬能充Max 2.萬能充 Pro 3. 太空艙""}",產品問題
+send_message_to_user,"{""user_message"": ""Lightning線插上去無反應""}",send_message_to_user,"{""agent_message"": ""請問您購買的是哪一款行動電源呢？我們的行動電源有不同型號和款式，提供的建議可能會有所不同，請幫我確認您的行動電源是： 1. 萬能充Max 2.萬能充 Pro 3. 太空艙""}",產品問題
+send_message_to_user,"{""user_message"": ""自帶線線插上去沒反應""}",send_message_to_user,"{""agent_message"": ""請問您購買的是哪一款行動電源呢？我們的行動電源有不同型號和款式，提供的建議可能會有所不同，請幫我確認您的行動電源是： 1. 萬能充Max 2.萬能充 Pro 3. 太空艙""}",產品問題
+send_message_to_user,"{""user_message"": ""無線充電沒反應""}",send_message_to_user,"{""agent_message"": ""請問您購買的是哪一款行動電源呢？我們的行動電源有不同型號和款式，提供的建議可能會有所不同，請幫我確認您的行動電源是： 1. 萬能充Max 2.萬能充 Pro 3. 太空艙""}",產品問題
+send_message_to_user,"{""user_message"": ""行充沒反應""}",send_message_to_user,"{""agent_message"": ""請問您購買的是哪一款行充呢？我們的行動電源有不同型號和款式，提供的建議可能會有所不同，請幫我確認您的行動電源是： 1. 萬能充Max 2.萬能充 Pro 3. 太空艙""}",產品問題
+send_message_to_user,"{""user_message"": ""行動電源沒反應""}",send_message_to_user,"{""agent_message"": ""請問您購買的是哪一款行動電源呢？我們的行動電源有不同型號和款式，提供的建議可能會有所不同，請幫我確認您的行動電源是： 1. 萬能充Max 2.萬能充 Pro 3. 太空艙""}",產品問題
+send_message_to_user,"{""user_message"": ""我行充的線好像壞掉了 接觸不良""}",send_message_to_user,"{""agent_message"": ""請問您購買的是哪一款行動電源呢？我們的行動電源有不同型號和款式，提供的建議可能會有所不同，請幫我確認您的行動電源是： 1. 萬能充Max 2.萬能充 Pro 3. 太空艙""}",產品問題
+send_message_to_user,"{""user_message"": ""2""}",update_user_profile,"{
+  ""request_json"": {
+   ""consulting_product"": “萬能充Pro”
+  }
+}",產品問題
+send_message_to_user,"{""user_message"": ""2.萬能充Pro""}",update_user_profile,"{
+  ""request_json"": {
+   ""consulting_product"": “萬能充Pro”
+  }
+}",產品問題
+send_message_to_user,"{""user_message"": ""萬能充 Pro""}",update_user_profile,"{
+  ""request_json"": {
+   ""consulting_product"": “萬能充Pro”
+  }
+}",產品問題
+send_message_to_user,"{""user_message"": ""萬能充Pro""}",update_user_profile,"{
+  ""request_json"": {
+   ""consulting_product"": “萬能充Pro”
+  }
+}",產品問題
+send_message_to_user,"{""user_message"": ""萬能充MAX無法充電
+插頭上types 是沒問題的 接線可以充電
+但是無法充電到電池""}",send_message_to_user,"{""agent_message"": ""能請您換個插座試試，也會有一樣的情況嗎?""}",產品問題
+send_message_to_user,"{""user_message"": ""對，還是有一樣的情況""}",send_message_to_user,"{""agent_message"": ""了解，我們可以幫您安排收回請技師檢測，但想先跟您確認一下目前萬能充 Pro 的購買與使用情形：您是在哪個渠道購買的呢？這顆行動電源您大約使用多久了呢？""}",產品問題
+send_message_to_user,"{""user_message"": ""萬能充MAX無法充電
+插頭上types 是沒問題的 接線可以充電
+但是無法充電到電池""}",send_message_to_user,"{""agent_message"": ""能請您換個插座試試，也會有一樣的情況嗎?""}",產品問題
+send_message_to_user,"{""user_message"": ""萬能充Max 正常充電下大約會多久增加1%電力呢？""}",send_message_to_user,"{""agent_message"": ""基本上萬能充Max 使用AC插座充電的話是充飽電需要2個小時左右""}",產品問題
+send_message_to_user,"{""user_message"": ""萬能充max的充電座才充不到第二次就充不了了 明明是新的怎麼品質是這樣呢""}",send_message_to_user,"{""agent_message"": ""很抱歉，聽到您遇到這樣的困擾。方便幫我確認一下，您是使用AC插座做充電嗎?""}",產品問題
+send_message_to_user,"{""user_message"": ""就是家中一般插座""}",send_message_to_user,"{""agent_message"": ""了解，換個插座也是一樣嗎?""}",產品問題
+send_message_to_user,"{""user_message"": ""嗯 試了3次都一樣""}",send_message_to_user,"{""agent_message"": ""了解，我們可以幫您安排收回請技師檢測，但想先跟您確認一下目前萬能充 Pro 的購買與使用情形：您是在哪個渠道購買的呢？這顆行動電源您大約使用多久了呢？""}",產品問題
+send_message_to_user,"{""user_message"": ""萬能充max 自帶線充電一直感應不良 Apple Watch無線充無法充電""}",update_user_profile,"{
+  ""request_json"": {
+   ""consulting_product"": “萬能充Max”
+  }
+}",產品問題
+send_message_to_user,"{""user_message"": ""萬能充max 自帶線充電一直感應不良 Apple Watch無線充無法充電""}",send_message_to_user,"{""agent_message"": ""您好，能請您再說明詳細一點嗎？您使用萬能充Max 充電前，有先點一下電源鍵後再使用嗎？
+小提醒，使用自帶線充電或無線充電，要先點一下電源鍵再使用喔""}",產品問題
+send_message_to_user,"{""user_message"": ""我有在官網跟你們購買萬能充MAX 於{date}收到後面使用的時候才知道內建的充電線有問題""}",get_current_time,{},產品問題
+get_current_time,"{
+  ""status"": ""success"",
+  ""data"": {
+    ""current_time"": ""{date_time}""
+  }
+}",send_message_to_user,"{""agent_message"": ""非常不好意思！我這邊幫您申請換貨，請您填寫表單登記喔～我們將會盡快協助您處理！完成申請後請將商品連同贈品、隨附文件用乾淨外箱包裝妥善，我們會安排宅配🚚前往取回哦！
+退/換貨申請表：https://moztech.co/C6Ydi""}",退貨/換貨
+send_message_to_user,"{""user_message"": ""我有在官網跟你們購買萬能充MAX 於{date}收到後面使用的時候才知道內建的充電線有問題""}",update_user_profile,"{
+  ""request_json"": {
+   ""consulting_product"": “萬能充Max”,
+   ""consulting_purchase_channel"": “官網”
+  }
+}",產品問題
+update_user_profile,"{
+    ""status"": ""success"",
+    ""data"": {
+        ""customer_name"": {customer_name},
+        ""customer_phone_number"": null,
+        ""customer_email"": {customer_email},
+        ""consulting_product"": 萬能充Max,
+        ""consulting_purchase_channel"": 官網,
+        ""consulting_issue_type"": null,
+        ""consulting_issue_description"": null,
+    }
+}",send_message_to_user,"{""agent_message"": ""您好，能請您再說明詳細一點，您說萬能充Max 內建的充電線有問題是怎麼樣的使用情況嗎？小提醒，使用自帶線充電，要先點一下電源鍵後插入使用""}",產品問題
+send_message_to_user,"{""user_message"": ""我有在官網跟你們購買萬能充MAX 於{date}收到後面使用的時候才知道內建的充電線有問題""}",send_message_to_user,"{""agent_message"": ""您好，能請您再說明詳細一點，您說萬能充Max 內建的充電線有問題是怎麼樣的使用情況嗎？小提醒，使用自帶線充電，要先點一下電源鍵後插入使用""}",產品問題
+send_message_to_user,"{""user_message"": ""我剛剛在高雄巨蛋臨時櫃買了萬能充max 回家打開時是56% 但我剛剛把行充插下去充電到現在都一直在56%""}",send_message_to_user,"{""agent_message"": ""您好，跟您確認下您充電的時間大約是多久呢?另外再充電的時候單數面板是否有閃爍呢?""}",產品問題
+send_message_to_user,"{""user_message"": ""我想詢問我前一晚將萬能充max充至100%拔下來旁邊放著未使用，但隔天早上起床行動電源剩5%，請問是他本身的問題還是使用上哪裡需要注意？""}",send_message_to_user,"{""agent_message"": ""跟您確認下萬能充Max 充飽電後是否有關機呢?""}",產品問題
+send_message_to_user,"{""user_message"": ""萬能充Max 要關機嗎？""}",send_message_to_user,"{""agent_message"": ""您好，萬能充MAX須按兩下手動關機喔""}",產品問題
+send_message_to_user,"{""user_message"": ""萬能充Max 要關機嗎？一班不是充飽電直接拔下來就好了嗎""}",send_message_to_user,"{""agent_message"": ""您好，萬能充MAX須按兩下手動關機喔""}",產品問題
+send_message_to_user,"{""user_message"": ""萬能充Max 無法蓄電""}",send_message_to_user,"{""agent_message"": ""了解，我方便幫您安排收回請技師檢測嗎？想先跟您確認一下目前萬能充 Max 的購買與使用情形：您是在哪個渠道購買的呢？這顆行動電源您大約使用多久了呢？""}",產品問題
+send_message_to_user,"{""user_message"": ""萬能充Max 充不了電”}",send_message_to_user,"{""agent_message"": ""您好，方便請您再說明詳細一點嗎？ 請問您是指萬能充Ｍax 無法幫手機充電，還是本體充不了電呢？""}",產品問題
+send_message_to_user,"{""user_message"": ""萬能充MAX本體充不了電“}",send_message_to_user,"{""agent_message"": ""了解，我們可以幫您安排收回請技師檢測，但想先跟您確認一下目前萬能充 Pro 的購買與使用情形：您是在哪個渠道購買的呢？這顆行動電源您大約使用多久了呢？""}",產品問題
+send_message_to_user,"{""user_message"": ""為什麼你們最新版的行動電源會快速掉電？“}",send_message_to_user,"{""agent_message"": ""請問您購買的是哪一款行動電源呢？我們的行動電源有不同型號和款式，提供的建議可能會有所不同，請幫我確認您的行動電源是： 1. 萬能充Max 2.萬能充 Pro 3. 太空艙""}",產品問題
+send_message_to_user,"{""user_message"": ""為什麼萬能充Max 會快速掉電還會發燙？“}",send_message_to_user,"{""agent_message"": ""跟您確認下之前萬能充Max 充飽電後是否有關機呢?""}",產品問題
+send_message_to_user,"{""user_message"": ""為什麼萬能充Max 會快速掉電？“}",send_message_to_user,"{""agent_message"": ""方便描述一下快速掉電的情況嗎？""}",產品問題
+send_message_to_user,"{""user_message"": ""今天早上 7:30 出門，當時這顆行充是 100% 電力
+過程中都放在包包裡，沒有使用
+10:30，本來要拿出來使用
+但電力只剩 42%“}",send_message_to_user,"{""agent_message"": ""跟您確認下之前萬能充Max 充飽電後是否有關機呢?""}",產品問題
+send_message_to_user,"{""user_message"": ""MOZTECH® 萬能充Pro""}",update_user_profile,"{
+  ""request_json"": {
+   ""consulting_product"": “萬能充Pro”
+  }
+}",產品問題
+update_user_profile,"{
+    ""status"": ""success"",
+    ""data"": {
+        ""customer_name"": {customer_name},
+        ""customer_phone_number"": null,
+        ""customer_email"": {customer_email},
+        ""consulting_product"": 萬能充Pro,
+        ""consulting_purchase_channel"": null,
+        ""consulting_issue_type"": null,
+        ""consulting_issue_description"": null,
+    }
+}",send_message_to_user,"{""agent_message"": ""好的，跟您確認一下萬能充Pro是充飽電的嗎？也麻煩您確認一下手機型號~請問是否有支援磁吸充電呢?""}",產品問題
+send_message_to_user,"{""user_message"": ""1""}",update_user_profile,"{
+  ""request_json"": {
+   ""consulting_product"": “萬能充Max”
+  }
+}",產品問題
+send_message_to_user,"{""user_message"": ""1. 萬能充Max""}",update_user_profile,"{
+  ""request_json"": {
+   ""consulting_product"": “萬能充Max”
+  }
+}",產品問題
+send_message_to_user,"{""user_message"": ""萬能充 Max""}",update_user_profile,"{
+  ""request_json"": {
+   ""consulting_product"": “萬能充Max”
+  }
+}",產品問題
+send_message_to_user,"{""user_message"": ""萬能充Max""}",update_user_profile,"{
+  ""request_json"": {
+   ""consulting_product"": “萬能充Max”
+  }
+}",產品問題
+send_message_to_user,"{""user_message"": ""MOZTECH® 萬能充Max""}",update_user_profile,"{
+  ""request_json"": {
+   ""consulting_product"": “萬能充Max”
+  }
+}",產品問題
+update_user_profile,"{
+    ""status"": ""success"",
+    ""data"": {
+        ""customer_name"": {customer_name},
+        ""customer_phone_number"": null,
+        ""customer_email"": {customer_email},
+        ""consulting_product"": 萬能充Max,
+        ""consulting_purchase_channel"": null,
+        ""consulting_issue_type"": null,
+        ""consulting_issue_description"": null,
+    }
+}",send_message_to_user,"{""agent_message"": ""好的，跟您確認一下萬能充Max是充飽電的嗎？也麻煩您確認一下手機型號~請問是否有支援磁吸充電呢?""}",產品問題
+update_user_profile,"{
+    ""status"": ""success"",
+    ""data"": {
+        ""customer_name"": {customer_name},
+        ""customer_phone_number"": null,
+        ""customer_email"": {customer_email},
+        ""consulting_product"": 萬能充Max,
+        ""consulting_purchase_channel"": null,
+        ""consulting_issue_type"": null,
+        ""consulting_issue_description"": null,
+    }
+}",send_message_to_user,"{""agent_message"": ""好的，使用萬能充Max 自帶線(Lightning)充電，要先點一下電源鍵後再插入使用喔""}",產品問題
+update_user_profile,"{
+    ""status"": ""success"",
+    ""data"": {
+        ""customer_name"": {customer_name},
+        ""customer_phone_number"": null,
+        ""customer_email"": {customer_email},
+        ""consulting_product"": 萬能充Max,
+        ""consulting_purchase_channel"": null,
+        ""consulting_issue_type"": null,
+        ""consulting_issue_description"": null,
+    }
+}",send_message_to_user,"{""agent_message"": ""好的，跟您確認一下萬能充Max是充飽電的嗎？也麻煩您確認一下手機型號~請問是否有支援磁吸充電呢?""}",產品問題
+send_message_to_user,"{""user_message"": ""自帶線充設備時，無法同時使用無線充電?}",send_message_to_user,"{""agent_message"": ""請問您購買的是哪一款行動電源呢？我們的行動電源有不同型號和款式，提供的建議可能會有所不同，請幫我確認您的行動電源是： 1. 萬能充Max 2.萬能充 Pro 3. 太空艙""}",產品問題
+update_user_profile,"{
+    ""status"": ""success"",
+    ""data"": {
+        ""customer_name"": {customer_name},
+        ""customer_phone_number"": null,
+        ""customer_email"": {customer_email},
+        ""consulting_product"": 萬能充Max,
+        ""consulting_purchase_channel"": null,
+        ""consulting_issue_type"": null,
+        ""consulting_issue_description"": null,
+    }
+}",send_message_to_user,"{""agent_message"": ""了解，使用萬能充Max 無線充，都要點一下電源鍵啟動再對位使用喔! 萬能充MAX是可以同時替多台設備充電的""}",產品問題
+update_user_profile,"{
+    ""status"": ""success"",
+    ""data"": {
+        ""customer_name"": {customer_name},
+        ""customer_phone_number"": null,
+        ""customer_email"": {customer_email},
+        ""consulting_product"": 萬能充Max,
+        ""consulting_purchase_channel"": null,
+        ""consulting_issue_type"": null,
+        ""consulting_issue_description"": null,
+    }
+}",send_message_to_user,"{""agent_message"": ""了解，使用萬能充Max 無線充電，要先點一下電源鍵後對位使用""}",產品問題
+send_message_to_user,"{""user_message"": ""萬能充Pro 電量是滿的。我的手機是iPhone X, 有支援磁吸充電呀！""}",send_message_to_user,"{""agent_message"": ""了解，萬能充Pro的無線充電要先按一下電源鍵後再做對位使用，您再對準設備正確的無線充電位置試試看～""}",產品問題
+send_message_to_user,"{""user_message"": ""試了還是不行""}",send_message_to_user,"{""agent_message"": ""好的，想先跟您確認一下目前產品的購買與使用情形： 您是在哪個渠道購買的呢？ 這顆行動電源您大約使用多久了呢？""}",產品問題
+send_message_to_user,"{""user_message"": ""我才剛在官網購買，剛拿到的""}",get_current_time,{},產品問題
+send_message_to_user,"{""user_message"": ""我在{Channel}買的，{Channel}客服請我和你們聯絡處理""}",update_user_profile,"{
+  ""request_json"": {
+    ""consulting_purchase_channel"": ""{Channel}""
+  }
+}",退貨/換貨
+update_user_profile,"{
+    ""status"": ""success"",
+    ""data"": {
+        ""customer_name"": {customer_name},
+        ""customer_phone_number"": null,
+        ""customer_email"": {customer_email},
+        ""consulting_product"": ""{product}"",
+        ""consulting_purchase_channel"": ""{Channel}"",
+        ""consulting_issue_type"": null,
+        ""consulting_issue_description"": null,
+    }
+}",send_message_to_user,"{""agent_message"": ""您好，您是什麼時候跟{Channel}聯繫的呢?收到商品的7天檢賞期時間內，原購物平台需協助您換貨唷""}",退貨/換貨
+send_message_to_user,"{""user_message"": ""我剛拿到沒多久就跟{Channel}聯繫了""}",send_message_to_user,"{""agent_message"": ""理解，因為您是在收到商品的7天檢賞期時間內，{Channel}需協助您換貨唷～請再跟{Channel}聯繫看看～""}",退貨/換貨
+send_message_to_user,"{""user_message"": ""大概用了3個月左右吧！/ 我在官網買的，大概用了一年多吧！""}",send_message_to_user,"{""agent_message"": ""了解！跟您確認下您先前是否有完成過線上保固登入呢? 您可以在MOZ CARE+線上保固登入系統查詢到您產品序號的保固狀態喔～ 登入保固網址：https://moztech.co/t2GQV""}",保固維修
+send_message_to_user,"{""user_message"": ""我登錄過了""}",send_message_to_user,"{""agent_message"": ""好的，那再麻煩您幫我們填寫線上維修申請單唷，我們將會盡快協助您處理！ ⚠️填單前務必確認保固序號是否已有完成線上保固登入
+維修表單：https://moztech.co/C6Ydi ""}",保固維修
+send_message_to_user,"{""user_message"": ""好的，我會填寫表單，謝謝！""}",send_message_to_user,"{""agent_message"": ""不客氣！如果還有其他問題，歡迎隨時告訴我：）""}",保固維修
+send_message_to_user,"{""user_message"": ""我登錄過了，但已經過保了""}",send_message_to_user,"{""agent_message"": ""已過保固時間的話，若需維修的話會有維修費用的產生，這邊提供維修價目表給您參考下。如果需要維修的話，這裡提供維修表單給您，再請您填表申請喔～⚠️填單前務必確認保固序號是否已有完成線上保固登入
+維修表單：https://moztech.co/C6Ydi ""}",保固維修
+send_message_to_user,"{""user_message"": ""好的，我會填寫表單，謝謝！""}",send_message_to_user,"{""agent_message"": ""不客氣！如果還有其他問題，歡迎隨時告訴我：）""}",保固維修
+send_message_to_user,"{""user_message"": ""我那時候好像沒有填保固""}",send_message_to_user,"{""agent_message"": ""好的，那再麻煩您幫我們填寫線上維修申請單唷，我們將會盡快協助您處理！ ⚠️填單前務必確認保固序號是否已有完成線上保固登入
+維修表單：https://moztech.co/C6Ydi ""}",保固維修
+send_message_to_user,"{""user_message"": ""我的行動電源正在冒煙，怎麼辦？""}",send_message_to_user,"{""agent_message"": ""您好，非常抱歉發生這種情況！請問是哪個行動電源產品? 請您立即停止使用，並將行動電源放在通風、遠離可燃物的地方。請勿觸摸或嘗試充電。我們可以協助檢修，請填寫維修表單：https://moztech.co/C6Ydi。""}",緊急通知
+send_message_to_user,"{""user_message"": ""我的{product}突然變得非常燙，還可以用嗎？""}",send_message_to_user,"{""agent_message"": ""您好，請您立即停止使用，並拔掉所有充電設備。請讓行動電源靜置 15 分鐘，觀察是否降溫。如果仍然持續發燙，請您將行動電源放置於通風處，避免繼續使用，我們可以協助檢修，請填寫維修表單：https://moztech.co/C6Ydi。""}",緊急通知
+send_message_to_user,"{""user_message"": ""{product}開始膨脹，還可以用嗎？""}",send_message_to_user,"{""agent_message"": ""您好，{product}膨脹可能代表電池受損，請您立即停止使用，並避免放在高溫或密閉空間。我們建議您不要嘗試壓縮、刺破或拆解，這可能會引起更嚴重的危險。請填寫維修表單https://moztech.co/C6Ydi，我們會協助您處理。""}",緊急通知
+send_message_to_user,"{""user_message"": ""我的充電器插電時出現火花，這正常嗎？""}",send_message_to_user,"{""agent_message"": ""您好，插拔時產生微小火花是正常現象，但如果火花較大或伴隨異常聲音、焦味，請您立即停止使用，並檢查插座與插頭是否有損壞。我們建議您提供購買資訊，我們可以協助進行檢查與維修，請將問題填寫於維修表單：https://moztech.co/C6Ydi。""}",緊急通知
+send_message_to_user,"{""user_message"": ""無線充電時手機變得異常燙手，怎麼辦？""}",send_message_to_user,"{""agent_message"": ""您好，請您立即停止充電，並檢查手機是否有異常發燙的情況。您可以嘗試使用其他充電設備測試，若仍然過熱，可能是設備或行動電源有問題，請填寫維修表單https://moztech.co/C6Ydi，我們會協助您處理。""}",緊急通知
+send_message_to_user,"{""user_message"": ""我的行動電源放在包包裡，突然變得異常燙手！""}",send_message_to_user,"{""agent_message"": ""您好，請立即將行動電源取出，放置於通風處，並避免觸摸或繼續使用。如有其他問題，請填寫維修表單https://moztech.co/C6Ydi，我們會協助您處理。""}",緊急通知
+send_message_to_user,"{""user_message"": ""充電過程中，行動電源突然失去電力，然後開始發熱？""}",send_message_to_user,"{""agent_message"": ""您好，請您立即拔掉充電線，讓行動電源靜置 15 分鐘，觀察是否恢復正常。如果仍然異常發熱，請您停止使用，如有其他問題，請填寫維修表單https://moztech.co/C6Ydi，我們會協助您處理。""}",緊急通知
+send_message_to_user,"{""user_message"": ""我的行動電源掉到地上後開始發熱，還可以用嗎？""}",send_message_to_user,"{""agent_message"": ""您好，請您暫停使用，因為強烈撞擊可能會影響內部電池結構，導致異常發熱或短路。如有其他問題，請填寫維修表單https://moztech.co/C6Ydi，我們會協助您處理。""}",緊急通知
+send_message_to_user,"{""user_message"": ""我的行動電源發熱後，外殼開始變形，怎麼辦？""}",send_message_to_user,"{""agent_message"": ""您好，外殼變形代表內部可能已經發生損壞，請立即停止使用，並將產品放置於通風處，避免進一步加熱。如有其他問題，請填寫維修表單https://moztech.co/C6Ydi，我們會協助您處理。""}",緊急通知
+send_message_to_user,"{""user_message"": ""插上充電器後，行動電源馬上發燙，怎麼辦？""}",send_message_to_user,"{""agent_message"": ""您好，請您立即拔除充電器，避免進一步損壞產品。如果行動電源持續發燙，請停止使用，如有其他問題，請填寫維修表單https://moztech.co/C6Ydi，我們會協助您處理。""}",緊急通知
+send_message_to_user,"{""user_message"": ""我的行動電源在充電時突然斷電，然後開始變燙？""}",send_message_to_user,"{""agent_message"": ""您好，行動電源本身沒有斷電機制，如果行動電源持續發燙，請停止使用。如有其他問題，請填寫維修表單https://moztech.co/C6Ydi，我們會協助您處理。""}",緊急通知
+send_message_to_user,"{""user_message"": ""我的行動電源摔到後開始發燙，我該怎麼辦？""}",send_message_to_user,"{""agent_message"": ""為了您的安全，建議您先停止使用這顆行動電源，並且避免繼續充電！有需要維修的話，可以先填寫維修表單：https://moztech.co/C6Ydi，我們將會盡快協助您處理！""}",緊急通知
+send_message_to_user,"{""user_message"": ""我的行動電源開始膨脹，怎麼處理？""}",send_message_to_user,"{""agent_message"": ""為了您的安全，建議您先停止使用這顆行動電源，並且避免繼續充電！有需要維修的話，可以先填寫維修表單：https://moztech.co/C6Ydi，我們將會盡快協助您處理！""}",緊急通知
+send_message_to_user,"{""user_message"": ""萬能充Pro正在冒煙，怎麼辦？""}",send_message_to_user,"{""agent_message"": ""您好，非常抱歉發生這種情況！請問是哪個行動電源產品? 請您立即停止使用，並將行動電源放在通風、遠離可燃物的地方。請勿觸摸或嘗試充電。我們可以協助檢修，請填寫維修表單：https://moztech.co/C6Ydi。""}",緊急通知
+send_message_to_user,"{""user_message"": ""我的萬能充Pro突然變得非常燙，還可以用嗎？""}",send_message_to_user,"{""agent_message"": ""您好，請您立即停止使用，並拔掉所有充電設備。請讓行動電源靜置 15 分鐘，觀察是否降溫。如果仍然持續發燙，請您將行動電源放置於通風處，避免繼續使用，我們可以協助檢修，請填寫維修表單：https://moztech.co/C6Ydi。""}",緊急通知
+send_message_to_user,"{""user_message"": ""萬能充Pro開始膨脹，還可以用嗎？""}",send_message_to_user,"{""agent_message"": ""您好，{product}膨脹可能代表電池受損，請您立即停止使用，並避免放在高溫或密閉空間。我們建議您不要嘗試壓縮、刺破或拆解，這可能會引起更嚴重的危險。請填寫維修表單https://moztech.co/C6Ydi，我們會協助您處理。""}",緊急通知
+send_message_to_user,"{""user_message"": ""我的萬能充Pro放在包包裡，突然變得異常燙手！""}",send_message_to_user,"{""agent_message"": ""您好，請立即將行動電源取出，放置於通風處，並避免觸摸或繼續使用。如有其他問題，請填寫維修表單https://moztech.co/C6Ydi，我們會協助您處理。""}",緊急通知
+send_message_to_user,"{""user_message"": ""充電過程中，萬能充Pro突然失去電力，然後開始發熱？""}",send_message_to_user,"{""agent_message"": ""您好，請您立即拔掉充電線，讓行動電源靜置 15 分鐘，觀察是否恢復正常。如果仍然異常發熱，請您停止使用，如有其他問題，請填寫維修表單https://moztech.co/C6Ydi，我們會協助您處理。""}",緊急通知
+send_message_to_user,"{""user_message"": ""我不小心把萬能充Pro掉到地上後開始發熱，還可以用嗎？""}",send_message_to_user,"{""agent_message"": ""您好，請您暫停使用，因為強烈撞擊可能會影響內部電池結構，導致異常發熱或短路。如有其他問題，請填寫維修表單https://moztech.co/C6Ydi，我們會協助您處理。""}",緊急通知
+send_message_to_user,"{""user_message"": ""萬能充Pro突然發熱，然後外殼開始變形，怎麼辦？""}",send_message_to_user,"{""agent_message"": ""您好，外殼變形代表內部可能已經發生損壞，請立即停止使用，並將產品放置於通風處，避免進一步加熱。如有其他問題，請填寫維修表單https://moztech.co/C6Ydi，我們會協助您處理。""}",緊急通知
+send_message_to_user,"{""user_message"": ""插上充電器後，萬能充Pro馬上發燙，你們的產品怎麼這麼不安全？""}",send_message_to_user,"{""agent_message"": ""您好，請您立即拔除充電器，避免進一步損壞產品。如果行動電源持續發燙，請停止使用，如有其他問題，請填寫維修表單https://moztech.co/C6Ydi，我們會協助您處理。""}",緊急通知
+send_message_to_user,"{""user_message"": ""萬能充Pro在充電時突然斷電，然後開始變燙？""}",send_message_to_user,"{""agent_message"": ""您好，行動電源本身沒有斷電機制，如果行動電源持續發燙，請停止使用。如有其他問題，請填寫維修表單https://moztech.co/C6Ydi，我們會協助您處理。""}",緊急通知
+send_message_to_user,"{""user_message"": ""萬能充Pro摔到後開始發燙，我該怎麼辦？""}",send_message_to_user,"{""agent_message"": ""為了您的安全，建議您先停止使用這顆行動電源，並且避免繼續充電！有需要維修的話，可以先填寫維修表單：https://moztech.co/C6Ydi，我們將會盡快協助您處理！""}",緊急通知
+send_message_to_user,"{""user_message"": ""萬能充Pro開始膨脹，怎麼處理？""}",send_message_to_user,"{""agent_message"": ""為了您的安全，建議您先停止使用這顆行動電源，並且避免繼續充電！有需要維修的話，可以先填寫維修表單：https://moztech.co/C6Ydi，我們將會盡快協助您處理！""}",緊急通知
+send_message_to_user,"{""user_message"": ""你好～我買了晶霧貼，但是好像不太服貼耶""}",send_message_to_user,"{""agent_message"": ""請問您購買的是哪一款晶霧貼呢？""}",產品問題
+send_message_to_user,"{""user_message"": ""MOZTECH® iPhone 無色抗藍光晶霧貼""}",send_message_to_user,"{""agent_message"": ""請問氣泡處長壓15秒到1分鐘後是否還會有相同狀況呢？""}",產品問題
+send_message_to_user,"{""user_message"": ""是的！邊緣一樣會有很多氣泡""}",send_message_to_user,"{""agent_message"": ""了解，先跟您確認一下是在哪個渠道購買的呢？ 這樣的狀況是近期突然出現的嗎?""}",產品問題
+send_message_to_user,"{""user_message"": ""我的晶霧貼剛貼上去就不太合了""}",send_message_to_user,"{""agent_message"": ""請問您購買的是哪一款晶霧貼呢？""}",產品問題
+send_message_to_user,"{""user_message"": ""MOZTECH® iPhone 無色抗藍光晶霧貼""}",send_message_to_user,"{""agent_message"": ""了解，想跟您確認下裸機也會有這個情況嗎?""}",產品問題
+send_message_to_user,"{""user_message"": ""是的，保護殼沒有碰到保護貼""}",send_message_to_user,"{""agent_message"": ""了解，先跟您確認一下是在哪個渠道購買的呢？ 大概什麼時候收到貨呢？""}",產品問題
+send_message_to_user,"{""user_message"": ""晶霧貼剛貼上去就和螢幕不吻合，試過長壓氣泡處許久都不見好轉，隔天只好自己撕下重貼，狀況都相同""}",send_message_to_user,"{""agent_message"": ""請問您購買的是哪一款晶霧貼呢？""}",產品問題
+send_message_to_user,"{""user_message"": ""MOZTECH® iPhone 無色抗藍光晶霧貼""}",send_message_to_user,"{""agent_message"": ""裸機的話也是會有此情況發生嗎?""}",產品問題
+send_message_to_user,"{""user_message"": ""對...我沒裝保護殼""}",send_message_to_user,"{""agent_message"": ""了解，先跟您確認一下是在哪個渠道購買的呢？ 大概什麼時候收到貨呢？""}",產品問題
+send_message_to_user,"{""user_message"": ""我才剛在官網購買，我這幾天才拆封貼到手機上""}",send_message_to_user,"{""agent_message"": ""了解，這個部分我幫您申請補寄，請您填寫表單登記喔～https://moztech.co/C6Ydi，我們將會盡快協助您處理！""}",退貨/換貨
+send_message_to_user,"{""user_message"": ""你好～我買了晶霧貼，但是貼上去好像不是滿版耶""}",send_message_to_user,"{""agent_message"": ""請問您購買的是哪一款晶霧貼呢？""}",產品問題
+send_message_to_user,"{""user_message"": ""MOZTECH® iPhone 無色抗藍光晶霧貼""}",send_message_to_user,"{""agent_message"": ""晶霧貼都是新一代滿版，厚度約是0.23mm，邊邊保有1-2mm的空間，會比較好拆裝手機殼！""}",產品問題
+send_message_to_user,"{""user_message"": ""可是這次貼好晶霧貼後，不到兩天邊緣就破損了""}",send_message_to_user,"{""agent_message"": ""您這幾天使用上有沒有撞擊到呢?""}",產品問題
+send_message_to_user,"{""user_message"": ""沒有耶～如果有撞擊到的話，手機邊緣的殼應該也會有刮痕或損傷""}",send_message_to_user,"{""agent_message"": ""這邊聽起來像是有被撞擊導致破裂的，因為晶霧貼四角跟邊框是屬於較脆弱的地方，若遇到較硬的品或撞擊力比較物大都有可能造成商品有刮痕或破損。感謝您支持我們品牌！晶霧貼部分確實是消耗品，我們的晶霧貼確實有邊緣強化結構專利，但晶霧貼畢竟是玻璃！還是有破損的可能！有幾個建議給您 ❶晶霧貼獨立放置在包包的暗袋或者口袋內盡量不要與其他物品有發生碰撞的可能 ❷ 選購保護殼盡量能夠高於手機螢幕本身，更能夠保護手機以及晶霧貼的耐用度！""}",產品問題
+send_message_to_user,"{""user_message"": ""才剛裝一天就破損了⋯""}",send_message_to_user,"{""agent_message"": ""不好意思，商品脫膜後就沒有辦法換了😭""}",退貨/換貨
+send_message_to_user,"{""user_message"": ""我在Pchome買的，才剛拿到""}",update_user_profile,"{
+  ""request_json"": {
+    ""consulting_purchase_channel"": ""Pchome""
+  }
+}",保固維修
+send_message_to_user,"{""user_message"": ""寄回去嗎？原包裝盒已不見可以用別的盒子寄回嗎？""}",send_message_to_user,"{""agent_message"": ""可以的喔！請用乾淨外箱包裝妥善，我們會安排宅配🚚前往取回哦！""}",保固維修
+send_message_to_user,"{""user_message"": ""我在Pchome買的，才剛拿到""}",update_user_profile,"{
+  ""request_json"": {
+    ""consulting_purchase_channel"": ""Pchome""
+  }
+}",產品問題
+update_user_profile,"{
+    ""status"": ""success"",
+    ""data"": {
+        ""customer_name"": {customer_name},
+        ""customer_phone_number"": null,
+        ""customer_email"": {customer_email},
+        ""consulting_product"": ""{product}"",
+        ""consulting_purchase_channel"": ""Pchome"",
+        ""consulting_issue_type"": null,
+        ""consulting_issue_description"": null,
+    }
+}",get_current_time,{},產品問題
+get_current_time,"{
+  ""status"": ""success"",
+  ""data"": {
+    ""current_time"": ""{date_time}""
+  }
+}",send_message_to_user,"{""agent_message"": ""不好意思，商品脫膜後就沒有辦法換了😭""}",退貨/換貨
+send_message_to_user,"{""user_message"": ""才剛裝一天就破損了⋯""}",send_message_to_user,"{""agent_message"": ""不好意思，退換貨的部分要麻煩您幫我聯繫原購買平台喔~""}",退貨/換貨
+get_current_time,"{
+  ""status"": ""success"",
+  ""data"": {
+    ""current_time"": ""{date_time}""
+  }
+}",send_message_to_user,"{""agent_message"": ""不好意思，商品脫膜後就沒有辦法換了😭""}",退貨/換貨
+update_user_profile,"{
+    ""status"": ""success"",
+    ""data"": {
+        ""customer_name"": {customer_name},
+        ""customer_phone_number"": null,
+        ""customer_email"": {customer_email},
+        ""consulting_product"": ""{product}"",
+        ""consulting_purchase_channel"": ""Pchome"",
+        ""consulting_issue_type"": null,
+        ""consulting_issue_description"": null,
+    }
+}",send_message_to_user,"{""agent_message"": ""不好意思，退換貨的部分要麻煩您幫我聯繫原購買平台喔~""}",退貨/換貨
+send_message_to_user,"{""user_message"": ""我剛拿到沒多久就跟Pchome聯繫了""}",send_message_to_user,"{""agent_message"": ""理解，因為您是在收到商品的7天檢賞期時間內，Pchome需協助您換貨唷～請再跟Pchome聯繫看看～""}",退貨/換貨
+send_message_to_user,"{""user_message"": ""我忘了耶！大概2週前吧！但我拆封就這樣了！""}",send_message_to_user,"{""agent_message"": ""感謝您支持我們品牌！不過晶霧貼部分確實是消耗品，因商品已經超過鑑賞期，若下次遇到請於鑑賞期內聯繫我們~""}",退貨/換貨
+send_message_to_user,"{""user_message"": ""大概2-3週前吧！但我拆封就這樣了！""}",send_message_to_user,"{""agent_message"": ""感謝您支持我們品牌！不過晶霧貼部分確實是消耗品，因商品已經超過鑑賞期，若下次遇到請於鑑賞期內聯繫我們~""}",退貨/換貨
+send_message_to_user,"{""user_message"": ""買了一陣子了""}",send_message_to_user,"{""agent_message"": ""感謝您支持我們品牌！不過晶霧貼部分確實是消耗品，因商品已經超過鑑賞期，若下次遇到請於鑑賞期內聯繫我們~""}",退貨/換貨
+send_message_to_user,"{""user_message"": ""蠻久了""}",send_message_to_user,"{""agent_message"": ""感謝您支持我們品牌！不過晶霧貼部分確實是消耗品，因商品已經超過鑑賞期，若下次遇到請於鑑賞期內聯繫我們~""}",退貨/換貨
+send_message_to_user,"{""user_message"": ""所以是沒辦法換了嗎？""}",send_message_to_user,"{""agent_message"": ""不好意思，因商品已經超過鑑賞期，而且晶霧貼是屬於消耗品，雖然我們的晶霧貼確實有邊緣強化結構專利，但晶霧貼畢竟是玻璃！還是有破損的可能！有幾個建議給您 ❶晶霧貼獨立放置在包包的暗袋或者口袋內盡量不要與其他物品有發生碰撞的可能 ❷ 選購保護殼盡量能夠高於手機螢幕本身，更能夠保護手機以及晶霧貼的耐用度！""}",退貨/換貨
+send_message_to_user,"{""user_message"": ""你好～我剛收到晶霧貼就破了！""}",send_message_to_user,"{""agent_message"": ""是剛收到就這樣嗎？保護貼上的貼膜還在嗎？""}",退貨/換貨
+send_message_to_user,"{""user_message"": ""對，我剛收到就是破的 都還沒用...""}",send_message_to_user,"{""agent_message"": ""了解，這個部分我幫您申請補寄，請您填寫表單登記喔～https://moztech.co/C6Ydi，記得幫我上傳開箱錄影呦～我們將會盡快協助您處理！""}",退貨/換貨
+send_message_to_user,"{""user_message"": ""我的萬能充Pro 充到 80% 就不充了""}",update_user_profile,"{
+  ""request_json"": {
+   ""consulting_product"": “萬能充Pro”
+  }
+}",產品問題
+update_user_profile,"{
+    ""status"": ""success"",
+    ""data"": {
+        ""customer_name"": {customer_name},
+        ""customer_phone_number"": null,
+        ""customer_email"": {customer_email},
+        ""consulting_product"": 萬能充Pro,
+        ""consulting_purchase_channel"": null,
+        ""consulting_issue_type"": null,
+        ""consulting_issue_description"": null,
+    }
+}",send_message_to_user,"{""agent_message"": ""這是正常的唷～因為手機鋰電池在 80% 前會啟用快速充電，80% 後會轉成涓流充電，避免長時間大電流讓電池過熱、縮短壽命 😊 所以在 80% 左右可能會看到充電變慢或暫停，這是保護電池的小機制，不用擔心喔～""}",產品問題
+send_message_to_user,"{""user_message"": ""萬能充Pro充電時會有滋滋聲""}",send_message_to_user,"{""agent_message"": ""不是壞掉啦～那是萬能充內部的升壓線圈或 DC-DC 轉換電路在工作時的高頻共振聲，就像電蚊拍工作時也會有聲音一樣～是正常現象，可以安心使用的喔 😊""}",產品問題
+update_user_profile,"{
+    ""status"": ""success"",
+    ""data"": {
+        ""customer_name"": {customer_name},
+        ""customer_phone_number"": null,
+        ""customer_email"": {customer_email},
+        ""consulting_product"": 萬能充Pro,
+        ""consulting_purchase_channel"": null,
+        ""consulting_issue_type"": null,
+        ""consulting_issue_description"": null,
+    }
+}",send_message_to_user,"{""agent_message"": ""不是壞掉啦～那是萬能充內部的升壓線圈或 DC-DC 轉換電路在工作時的高頻共振聲，就像電蚊拍工作時也會有聲音一樣～是正常現象，可以安心使用的喔 😊""}",產品問題
+send_message_to_user,"{""user_message"": ""萬能充Pro自帶線充電沒反應或斷斷續續怎麼辦？""}",send_message_to_user,"{""agent_message"": ""可能是手機充電口有灰塵～建議先清潔充電口與自帶線接頭再試試看 🧹 也可以換另一支手機充電測試，幫忙排除是不是設備的問題唷～""}",產品問題
+update_user_profile,"{
+    ""status"": ""success"",
+    ""data"": {
+        ""customer_name"": {customer_name},
+        ""customer_phone_number"": null,
+        ""customer_email"": {customer_email},
+        ""consulting_product"": 萬能充Pro,
+        ""consulting_purchase_channel"": null,
+        ""consulting_issue_type"": null,
+        ""consulting_issue_description"": null,
+    }
+}",send_message_to_user,"{""agent_message"": ""可能是手機充電口有灰塵～建議先清潔充電口與自帶線接頭再試試看 🧹 也可以換另一支手機充電測試，幫忙排除是不是設備的問題唷～""}",產品問題
+send_message_to_user,"{""user_message"": ""萬能充Pro無線充電完全沒反應""}",send_message_to_user,"{""agent_message"": ""請先按一下萬能充Pro 的電源鍵，然後將手機對準無線充電感應區再試試～確保對位正確應該就可以囉""}",產品問題
+send_message_to_user,"{""agent_message"": ""不是壞掉啦～那是萬能充內部的升壓線圈或 DC-DC 轉換電路在工作時的高頻共振聲，就像電蚊拍工作時也會有聲音一樣～是正常現象，可以安心使用的喔 😊""}",send_message_to_user,"{""agent_message"": ""請先按一下萬能充Pro 的電源鍵，然後將手機對準無線充電感應區再試試～確保對位正確應該就可以囉""}",產品問題
+send_message_to_user,"{""user_message"": ""什麼意思？我用你們的產品充不了電，你說行動充問題已排除？？
+抱歉我不懂 你的另一條充電線連接手機是指行動充上的另一個type C 的線還是我自己的線
+我的手機是iphone的孔 不能插另一條typeC的線吧😂""}",send_message_to_user,"{""agent_message"": ""抱歉讓您誤會了。感謝您配合排查行動電源的問題，通過您的測試，我們可以排除行動電源本身的問題，看起來應該是萬能充Pro的自帶線有異常導致的。我們可以幫您安排檢修喔～想先跟您確認一下購買的狀況：
+1. 您大概是什麼時候購買的？
+2. 您當初是在哪個渠道購買的呢？""}",產品問題
+send_message_to_user,"{""user_message"": ""為什麼萬能充Pro自帶線不能充 Switch / 平板？""}",send_message_to_user,"{""agent_message"": ""因為它們需要更高的輸出功率，自帶線的設計主要是為手機充電，所以輸出較低～ 建議可以用您自己的線材搭配萬能充的 USB 輸出孔來充，速度與穩定度會更好唷 👍""}",產品問題
+send_message_to_user,"{""user_message"": ""萬能充Pro可以幫筆電充電嗎？""}",send_message_to_user,"{""agent_message"": ""不行唷 🙇 由於筆電需要的充電瓦數較高，萬能充Pro 無法提供足夠的輸出功率～""}",產品問題
+send_message_to_user,"{""user_message"": ""萬能充Pro插頭插電有火花正常嗎？""}",send_message_to_user,"{""agent_message"": ""正常的～插頭接觸瞬間接觸面積小，電流瞬間流過時可能會出現微小火花 🔌✨ 但如果火花大、伴隨異味或過熱，請先暫停使用，並檢查插座狀況唷～""}",產品問題
+send_message_to_user,"{""user_message"": ""萬能充Pro可以邊充電邊幫手機充嗎？""}",send_message_to_user,"{""agent_message"": ""可以，但長期這樣會加速電池損耗～ 而且同時蓄電＋放電時，萬能充Pro 為了安全會關閉快充模式，充電速度會變慢喔～ 建議充飽後再幫手機充電，可以延長電池壽命 😊""}",產品問題
+send_message_to_user,"{""user_message"": ""萬能充Pro電量顯示面板有刮痕""}",send_message_to_user,"{""agent_message"": ""那應該是保護膜唷～可以直接撕掉試試看，刮痕應該是在膜上，不會影響本體 ""}",產品問題
+send_message_to_user,"{""user_message"": ""第一次使用萬能充Pro要先充飽嗎？""}",send_message_to_user,"{""agent_message"": ""出廠前已經充過電，所以會有部分電量～可以直接用，也可以先充滿再用，依您的習慣決定唷 😄""}",產品問題
+send_message_to_user,"{""user_message"": ""萬能充Pro可以用延長線充電嗎？""}",send_message_to_user,"{""agent_message"": ""不太建議～因為萬能充Pro 本體有一定重量，如果插頭與插座沒有垂直卡穩，使用延長線可能造成接觸不良，產生火花影響安全 ⚠️ 如果真的要用，一定要確認插頭穩固卡好喔～""}",產品問題
+send_message_to_user,"{""user_message"": ""萬能充Pro充電時顯示「進水」是什麼情況？""}",send_message_to_user,"{""agent_message"": ""這是 iOS 系統的小 Bug～需等蘋果更新修復""}",產品問題
+send_message_to_user,"{""user_message"": ""為什麼萬能充Pro很快就沒電？""}",send_message_to_user,"{""agent_message"": ""需要先了解您的使用情況～如果萬能充不到 3 小時就充飽，但幫手機充不到一次就沒電，可能是電池異常，需要安排檢測維修 🙇""}",產品問題
+send_message_to_user,"{""user_message"": ""插座無法幫萬能充充電""}",send_message_to_user,"{""agent_message"": ""請先確認牆壁插座與延長線是否正常供電""}",產品問題
+send_message_to_user,"{""user_message"": ""萬能充Pro外接孔充電沒反應""}",send_message_to_user,"{""agent_message"": ""請先換一條線材試試～有時候是線材本身接觸不良造成的。""}",產品問題
+send_message_to_user,"{""user_message"": ""萬能充Pro按電源開關無法開機""}",send_message_to_user,"{""agent_message"": ""可以先用插座幫萬能充充電，看看是否能正常進電～""}",產品問題
+send_message_to_user,"{""user_message"": ""我這幾天幫萬能充充電""}",send_message_to_user,"{""agent_message"": ""如果可以充電，可能是部分零件故障，可能需要安排檢修。先跟您確認一下目前萬能充的購買與使用情形： 您是在哪個渠道購買的呢？ 這顆行動電源您大約使用多久了呢？""}",產品問題
+send_message_to_user,"{""user_message"": ""手機支架吸盤吸不住""}",send_message_to_user,"{""agent_message"": ""使用的時候要記得保持開機狀態唷～建議先清潔吸盤和要吸附的表面，再將支架壓緊在平面上，這樣吸附會更牢固""}",產品問題
+send_message_to_user,"{""user_message"": ""真空吸盤手機支架自動關機""}",send_message_to_user,"{""agent_message"": ""這種情況可能是內部電池異常，可能需要安排收回檢測 🙇 想先跟您確認一下目前真空手機架的購買與使用情形：這個真空手機架您大約使用多久了呢？""}",產品問題
+send_message_to_user,"{""user_message"": ""真空吸盤手機支架可以帶出國嗎？""}",send_message_to_user,"{""agent_message"": ""可以的～不過要注意不能託運，建議隨身攜帶喔！""}",產品問題
+send_message_to_user,"{""user_message"": ""真空吸盤手機支架一次性引磁片/靜電膜是什麼意思？""}",send_message_to_user,"{""agent_message"": ""意思是可以一次使用，取下時無痕移除～而且基本上不需要額外的工具或清潔劑就能拆掉""}",產品問題
+send_message_to_user,"{""user_message"": ""真空吸盤手機支架可以用在車上嗎？""}",send_message_to_user,"{""agent_message"": ""可以的～建議吸附在車內玻璃位置，穩定度會比較好唷～""}",產品問題
+send_message_to_user,"{""user_message"": ""真空吸盤手機支架磁吸面可以旋轉嗎？""}",send_message_to_user,"{""agent_message"": ""抱歉～磁吸面本身是固定的，無法旋轉 😢""}",產品問題
+send_message_to_user,"{""user_message"": ""為什麼真空吸盤手機支架會不定時發出抽真空聲音？""}",send_message_to_user,"{""agent_message"": ""建議您先試試看吸附在不同的平面上，如果各種平面都會出現這種情況，可能需要送回來檢修喔 🙇 想先跟您確認一下目前真空手機架的購買與使用情形：這個真空手機架您大約使用多久了呢？""}",產品問題
+send_message_to_user,"{""user_message"": ""真空吸盤手機支架可以吸附在一般牆壁上嗎？""}",send_message_to_user,"{""agent_message"": ""建議吸附在光滑平面～像玻璃、亮面金屬或瓷磚都很適合，這樣吸力才會牢固""}",產品問題
+send_message_to_user,"{""user_message"": ""真空吸盤手機支架長按開關無法關機""}",send_message_to_user,"{""agent_message"": ""請您先確認是不是按到正確的開關鍵～有時候可能是按到其他按鍵而不是電源鍵唷 😄""}",產品問題
+send_message_to_user,"{""user_message"": ""MOZTECH® iPhone 無色抗藍光晶霧貼會碎邊嗎？""}",send_message_to_user,"{""agent_message"": ""我們的晶霧貼有 9H 硬度 💪，但如果遇到硬物、大力撞擊或特定角度的碰撞，還是可能會刮傷或碎邊。保護貼屬於消耗品～就算有邊緣強化，畢竟是玻璃，還是有可能破損的唷！""}",產品問題
+send_message_to_user,"{""user_message"": ""MOZTECH® iPhone 無色抗藍光晶霧貼是滿版的嗎？""}",send_message_to_user,"{""agent_message"": ""是的～採用新一代滿版設計，厚度約 0.23mm，邊緣保留 1-2mm，這樣拆裝手機殼會更方便 😊""}",產品問題
+send_message_to_user,"{""user_message"": ""MOZTECH® iPhone 無色抗藍光晶霧貼可以用酒精清潔嗎？""}",send_message_to_user,"{""agent_message"": ""不建議長期使用酒精清潔～因為酒精有侵蝕性，時間久了可能會影響保護貼的狀態 🙇""}",產品問題
+send_message_to_user,"{""user_message"": ""有代貼服務嗎？""}",send_message_to_user,"{""agent_message"": ""有的～您可以憑隨貨附贈的「貼膜兌換券」，到我們的合作經銷點免費貼膜喔！(*此活動僅限官方直營線上平台購買享有)""}",產品問題
+send_message_to_user,"{""user_message"": ""MOZTECH® iPhone 無色抗藍光晶霧貼會影響前鏡頭清晰度嗎？""}",send_message_to_user,"{""agent_message"": ""不會的～我們所有的工藝設計（防窺、霧面、抗藍光）都有避開前鏡頭位置，確保拍攝依然清晰 📷✨""}",產品問題
+send_message_to_user,"{""user_message"": ""7天鑑賞期內晶霧貼非瑕疵品可以換貨嗎？""}",send_message_to_user,"{""agent_message"": ""可以更換～但因為是非瑕疵品，需自付運費 NT$120 🚚 我們會提供匯款帳號，完成轉帳後再提供帳號末 5 碼給客服即可。""}",產品問題
+send_message_to_user,"{""user_message"": ""MOZTECH® iPhone 無色抗藍光晶霧貼貼膜後浮邊怎麼辦？""}",send_message_to_user,"{""agent_message"": ""先確認是不是因為貼歪造成的～如果沒有貼歪，可以在浮邊位置按壓 30-60 秒排出空氣。如果還是無法排除，且是 7 日內購買的，我們可以補寄一片新的給您 😊""}",產品問題
+send_message_to_user,"{""user_message"": ""MOZTECH® iPhone 無色抗藍光晶霧貼貼膜後有小氣泡怎麼辦？""}",send_message_to_user,"{""agent_message"": ""通常是因為貼膜前除塵不完全～建議輕輕抬起保護貼，用附贈的清潔包將灰塵清除，再重新貼回。 如果氣泡內有凸起的髒污，而且是在 7 日內購買，我們可以補寄新的給您 🙇""}",產品問題
+send_message_to_user,"{""user_message"": ""MOZTECH® iPhone 無色抗藍光晶霧貼使用一段時間後破損""}",send_message_to_user,"{""agent_message"": ""這種情況通常屬於使用過程中的耗損或撞擊造成的～建議您更換新品，確保最佳保護效果 💡""}",產品問題
+send_message_to_user,"{""user_message"": ""已填寫""}",send_message_to_user,"{""agent_message"": ""謝謝您，送出表單即完成登記囉，MOZTECH 會於3-5個工作天為您安排派車收件。
+派車後，將以 mail 通知運單號，請您先將商品妥善防撞包裝後(不用原包裝)交與司機收回。""}",維修處理
+send_message_to_user,"{""user_message"": ""剛剛已經交給司機了""}",send_message_to_user,"{""agent_message"": ""收到，您送修的商品已經維修完成囉～我們已通知技師安排回寄給您，寄出時有信件通知，再麻煩您留意下！""}",維修處理
+send_message_to_user,"{""user_message"": ""我填好申請表了，什麼時候會修好送回呢？""}",send_message_to_user,"{""agent_message"": ""您好，您送修的商品已經維修完成囉～我們已通知技師安排回寄給您，寄出時有信件通知，再麻煩您留意下！""}",維修處理
+send_message_to_user,"{""user_message"": ""什麼時候會修好送回呢？""}",send_message_to_user,"{""agent_message"": ""您好，您送修的商品已經維修完成囉～我們已通知技師安排回寄給您，寄出時有信件通知，再麻煩您留意下！""}",維修處理
+send_message_to_user,"{""user_message"": ""我填好申請表了，什麼時候會修好送回呢？""}",send_message_to_user,"{""agent_message"": ""您好，您送修的商品已經維修完成囉～我們已通知技師安排回寄給您，寄出時有信件通知，再麻煩您留意下！""}",維修處理
+send_message_to_user,"{""user_message"": ""什麼時候會修好？""}",send_message_to_user,"{""agent_message"": ""您好，您送修的商品已經維修完成囉～我們已通知技師安排回寄給您，寄出時有信件通知，再麻煩您留意下！""}",維修處理
+send_message_to_user,"{""user_message"": ""收到了""}",send_message_to_user,"{""agent_message"": ""謝謝，目前有需要其他的協助嗎?""}",完成對話
+send_message_to_user,"{""user_message"": ""暫時沒有""}",send_message_to_user,"{""agent_message"": ""謝謝您～～～如果需要其他服務，隨時都可以來找我喲！為了提升我們的服務品質，請給我們一分鐘的時間聽聽你的想法， 請填寫：https://docs.google.com/forms/d/1S0gkFyJQrwS017lw4pSOntQtXmLf3mgTiWsCPEbyh4c/preview""}",完成對話
+send_message_to_user,"{""user_message"": ""收到了""}",send_message_to_user,"{""agent_message"": ""謝謝，目前有需要其他的協助嗎?""}",完成對話
+send_message_to_user,"{""user_message"": ""暫時沒有""}",send_message_to_user,"{""agent_message"": ""謝謝您～～～如果需要其他服務，隨時都可以來找我喲！為了提升我們的服務品質，請給我們一分鐘的時間聽聽你的想法， 請填寫：https://docs.google.com/forms/d/1S0gkFyJQrwS017lw4pSOntQtXmLf3mgTiWsCPEbyh4c/preview""}",完成對話
+send_message_to_user,"{""user_message"": ""收到了""}",send_message_to_user,"{""agent_message"": ""謝謝，目前有需要其他的協助嗎?""}",完成對話
+send_message_to_user,"{""user_message"": ""暫時沒有""}",send_message_to_user,"{""agent_message"": ""謝謝您～～～如果需要其他服務，隨時都可以來找我喲！為了提升我們的服務品質，請給我們一分鐘的時間聽聽你的想法， 請填寫：https://docs.google.com/forms/d/1S0gkFyJQrwS017lw4pSOntQtXmLf3mgTiWsCPEbyh4c/preview""}",完成對話
+send_message_to_user,"{""user_message"": ""那算了，沒關係就這樣吧""}",send_message_to_user,"{""agent_message"": ""好的，如果還有其他問題，歡迎隨時告訴我：）""}",完成對話
+send_message_to_user,"{""user_message"": ""(結束對話)""}",reset_user_profile,{},結束對話
+reset_user_profile,"{
+    ""status"": ""error"",
+    ""error_code"": ""E99001"",
+    ""errors"": [
+        ""Something went wrong""
+    ]
+}",send_message_to_user,"{""agent_message"": ""謝謝您～～～如果需要其他服務，隨時都可以來找我喲！如果有任何反饋也歡迎告訴我們～""}",結束對話
+reset_user_profile,"{
+    ""status"": ""success"",
+    ""data"": {
+        ""customer_name"": {customer_name},
+        ""customer_phone_number"": null,
+        ""customer_email"": {customer_email},
+        ""consulting_product"": null,
+        ""consulting_purchase_channel"": null,
+        ""consulting_issue_type"": null,
+        ""consulting_issue_description"": null,
+    }
+}",send_message_to_user,"{""agent_message"": ""謝謝您～～～如果需要其他服務，隨時都可以來找我喲！如果有任何反饋也歡迎告訴我們～""}",結束對話
+send_message_to_user,"{""user_message"": ""(結束對話)""}",reset_user_profile,{},結束對話
+reset_user_profile,"{
+    ""status"": ""error"",
+    ""error_code"": ""E99001"",
+    ""errors"": [
+        ""Something went wrong""
+    ]
+}",send_message_to_user,"{""agent_message"": ""謝謝您～～～如果需要其他服務，隨時都可以來找我喲！如果有任何反饋也歡迎告訴我們～""}",結束對話
+reset_user_profile,"{
+    ""status"": ""success"",
+    ""data"": {
+        ""customer_name"": {customer_name},
+        ""customer_phone_number"": null,
+        ""customer_email"": {customer_email},
+        ""consulting_product"": null,
+        ""consulting_purchase_channel"": null,
+        ""consulting_issue_type"": null,
+        ""consulting_issue_description"": null,
+    }
+}",send_message_to_user,"{""agent_message"": ""謝謝您～～～如果需要其他服務，隨時都可以來找我喲！如果有任何反饋也歡迎告訴我們～""}",結束對話
+send_message_to_user,"{""user_message"": ""(結束對話)""}",reset_user_profile,{},結束對話
+reset_user_profile,"{
+    ""status"": ""error"",
+    ""error_code"": ""E99001"",
+    ""errors"": [
+        ""Something went wrong""
+    ]
+}",send_message_to_user,"{""agent_message"": ""謝謝您～～～如果需要其他服務，隨時都可以來找我喲！如果有任何反饋也歡迎告訴我們～""}",結束對話
+reset_user_profile,"{
+    ""status"": ""success"",
+    ""data"": {
+        ""customer_name"": {customer_name},
+        ""customer_phone_number"": null,
+        ""customer_email"": {customer_email},
+        ""consulting_product"": null,
+        ""consulting_purchase_channel"": null,
+        ""consulting_issue_type"": null,
+        ""consulting_issue_description"": null,
+    }
+}",send_message_to_user,"{""agent_message"": ""謝謝您～～～如果需要其他服務，隨時都可以來找我喲！如果有任何反饋也歡迎告訴我們～""}",結束對話
+send_message_to_user,"{""user_message"": ""(結束對話)""}",reset_user_profile,{},結束對話
+reset_user_profile,"{
+    ""status"": ""error"",
+    ""error_code"": ""E99001"",
+    ""errors"": [
+        ""Something went wrong""
+    ]
+}",send_message_to_user,"{""agent_message"": ""謝謝您～～～如果需要其他服務，隨時都可以來找我喲！如果有任何反饋也歡迎告訴我們～""}",結束對話
+reset_user_profile,"{
+    ""status"": ""success"",
+    ""data"": {
+        ""customer_name"": {customer_name},
+        ""customer_phone_number"": null,
+        ""customer_email"": {customer_email},
+        ""consulting_product"": null,
+        ""consulting_purchase_channel"": null,
+        ""consulting_issue_type"": null,
+        ""consulting_issue_description"": null,
+    }
+}",send_message_to_user,"{""agent_message"": ""謝謝您～～～如果需要其他服務，隨時都可以來找我喲！如果有任何反饋也歡迎告訴我們～""}",結束對話
